@@ -1,4 +1,4 @@
-Welcome to the kill_the_werewolf wiki!
+Welcome to the "Kill The Werewolf" wiki!
 
 Documenting Process
 
