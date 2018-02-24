@@ -58,6 +58,11 @@ if the body is an object or an array, content type is set to application/json
 
 res.set() - set a response header
 
+data in a POST request is sent within the body
+[http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/12](http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/12)
+data in a GET request is sent in the url's query string as name value pairs: ?firstname=joe&lastname=versoza
+[http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/13](http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/13)
+
 'npm init'
 <br/>&nbsp;&nbsp;* package.json is used for specifying how your code is imported into another file (what name to use, what the license is, etc.).
 <br/>&nbsp;&nbsp;* main in package.json specifies the entry point of your app (for module importing)
