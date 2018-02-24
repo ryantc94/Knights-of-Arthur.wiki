@@ -19,10 +19,10 @@ database access - an abstraction layer for dealing with databases
 general project structure - a standard way for organizing your project
 
 'npm init'
-<br />&nbsp;&nbsp;* package.json is used for specifying how your code is imported into another file (what name to use, what the license is, etc.).
-<br />&nbsp;&nbsp;* main in package.json specifies the entry point of your app (for module importing)
-<br />&nbsp;&nbsp;* dependencies - tracks required libraries and packages for you actual project to be installed and deployed 'npm install --save'
-<br />&nbsp;&nbsp;* devDependencies - dependencies that are only necessary if you're working on or developing a project 'npm install --save-dev'
+&nbsp;&nbsp;* package.json is used for specifying how your code is imported into another file (what name to use, what the license is, etc.).
+&nbsp;&nbsp;* main in package.json specifies the entry point of your app (for module importing)
+&nbsp;&nbsp;* dependencies - tracks required libraries and packages for you actual project to be installed and deployed 'npm install --save'
+&nbsp;&nbsp;* devDependencies - dependencies that are only necessary if you're working on or developing a project 'npm install --save-dev'
 
 'npm install express-generator'
 
