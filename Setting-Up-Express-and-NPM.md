@@ -63,6 +63,9 @@ data in a POST request is sent within the body
 data in a GET request is sent in the url's query string as name value pairs: ?firstname=joe&lastname=versoza
 [http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/13](http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/13)
 
+response
+[http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/17](http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/17)
+
 'npm init'
 <br/>&nbsp;&nbsp;* package.json is used for specifying how your code is imported into another file (what name to use, what the license is, etc.).
 <br/>&nbsp;&nbsp;* main in package.json specifies the entry point of your app (for module importing)
@@ -71,7 +74,11 @@ data in a GET request is sent in the url's query string as name value pairs: ?fi
 
 'npm install express-generator'
 'npm install --save-dev babel-cli babel-preset-env'
-for es6 to es5
+'npm install --save-dev babel-preset-es2015 babel-preset-stage-2'
+
+npm scripts have unique keywords for scripts (added a script in package json to start dev)
+
+
 
 
 
