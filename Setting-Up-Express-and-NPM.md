@@ -31,6 +31,33 @@ won't make too many design decisions for you (and the ones that are made are usu
 leaves many features up to the developer (and usually relies on third-party tools and libraries for those features)
 maybe even fits in a single file!
 
+A little bit about Express:
+
+built on top of node and node's http module
+you'll find some familiar (but augmented) objects, like request and response
+minimal, more like sinatra or flask rather than rails or django
+flexible - your project layout is up to you, you choose what features you'd like integrated, etc.
+
+express() - creates a new express application
+
+allows for configuration
+takes on functionality of Server object in http module only example
+note that you can call some methods on it based on http verbs (request methods)
+
+app.VERB(path, [callback]…, callback) - defines routes
+
+verb is an HTTP request method (such as get)
+maps a url to a callback (or multiple callback functions)
+path is case insensitive, can have trailing slash and query string
+
+res.send([body]) - send a response
+
+sends all set headers
+if the body is a string, content type is set to text/html
+if the body is an object or an array, content type is set to application/json
+
+res.set() - set a response header
+
 'npm init'
 <br/>&nbsp;&nbsp;* package.json is used for specifying how your code is imported into another file (what name to use, what the license is, etc.).
 <br/>&nbsp;&nbsp;* main in package.json specifies the entry point of your app (for module importing)
@@ -38,6 +65,8 @@ maybe even fits in a single file!
 <br/>&nbsp;&nbsp;* devDependencies - dependencies that are only necessary if you're working on or developing a project 'npm install --save-dev'
 
 'npm install express-generator'
+'npm install --save-dev babel-cli babel-preset-env'
+for es6 to es5
 
 
 
