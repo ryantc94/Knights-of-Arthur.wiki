@@ -10,6 +10,8 @@ Express
 
 A web framework is a set of tools, libraries or software that reduces the overhead of developing web applications.
 
+****since express is built ontop of http as an http module library, you still need to go create an http node server
+
 Some features that a web framework may provide are: →
 
 templating - to keep logic out of your presentation
