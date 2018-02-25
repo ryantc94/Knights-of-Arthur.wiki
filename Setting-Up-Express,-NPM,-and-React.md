@@ -68,6 +68,11 @@ data in a GET request is sent in the url's query string as name value pairs: ?fi
 response
 [http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/17](http://jvers.com/csci-ua.0480-fall2016-007/slides/09/request-response.html#/17)
 
+React (Create-React-App)
+
+https://github.com/facebook/create-react-app/blob/master/packages/react-scripts/template/README.md
+
+
 'npm init'
 <br/>&nbsp;&nbsp;* package.json is used for specifying how your code is imported into another file (what name to use, what the license is, etc.).
 <br/>&nbsp;&nbsp;* main in package.json specifies the entry point of your app (for module importing)
@@ -79,6 +84,10 @@ response
 'npm install --save-dev babel-preset-es2015 babel-preset-stage-2'
 
 npm scripts have unique keywords for scripts (added a script in package json to start dev)
+
+Package.json Proxy
+
+The way this works is, any time your React app makes a request to something that’s not a static asset (not an image or CSS or index.html, basically), it will forward the request to the server specified in "proxy".
 
 
 
