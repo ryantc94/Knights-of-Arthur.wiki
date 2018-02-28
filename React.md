@@ -4,11 +4,16 @@
 * TODO: Should read about the virtual DOM and take notes...
 * 'index.js is the standard way to mount a React application into the DOM.' - Link 3
 
+*What’s the difference between client side rendering and server side rendering?
+*^ Client side rendering — Normally when using React, your browser will download a minimal HTML page, and the content will be filled in by JavaScript.
+*^ With Server side rendering, the initial content is generated on the server, so your browser can download a page with HTML content already in place. Updates to the content are still handled in the browser.
+
 ### Serving React Server Side (Link 3)
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
 * http://wesbos.com/template-strings-html/
 * ... I did not know you could just write HTML into a constant and then just give that to the DOM in the html property with javascript.
 * This relies on webpack to compile (static?) files
+* https://reactjs.org/docs/react-dom-server.html#rendertostring
 
 ### Serving React Client Side
 * Look at Create-React-App I think it scaffolds a client side react app by default
@@ -30,9 +35,11 @@
 * React Router is dynamic Routing
 * Dynamic Routing vs Static Routing
 * ^ Link 2 (Look at the second answer, the first answer touches upon a different point about React-Router and not about Dynamic Routing (kinda but not really, more like dynamically creating React-Router routes)...
-* ^ Dynamic Routing: 
-* ^ Static Routing: 
+* ^ Dynamic Routing: Routes are determined after render and know which component to render
+* ^ Static Routing: Routes are defined in server before render
 * https://github.com/ReactTraining/history
+
+
 
 ## Links
 ***
