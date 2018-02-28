@@ -10,6 +10,9 @@
 * ... I did not know you could just write HTML into a constant and then just give that to the DOM in the html property with javascript.
 * This relies on webpack to compile (static?) files
 
+### Serving React Client Side
+* Look at Create-React-App I think it scaffolds a client side react app by default
+
 ***
 
 ## Webpack 
