@@ -10,7 +10,7 @@
 
 * React Router is dynamic Routing
 * Dynamic Routing vs Static Routing
-* ^https://stackoverflow.com/questions/46096518/what-exactly-is-dynamic-routing-in-reactjs
+* ^ Link 2
 * ^ Dynamic Routing: 
 * ^ Static Routing: 
 
