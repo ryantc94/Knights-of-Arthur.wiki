@@ -4,9 +4,9 @@
 * TODO: Should read about the virtual DOM and take notes...
 * 'index.js is the standard way to mount a React application into the DOM.' - Link 3
 
-*What’s the difference between client side rendering and server side rendering?
-*^ Client side rendering — Normally when using React, your browser will download a minimal HTML page, and the content will be filled in by JavaScript.
-*^ With Server side rendering, the initial content is generated on the server, so your browser can download a page with HTML content already in place. Updates to the content are still handled in the browser.
+* What’s the difference between client side rendering and server side rendering?
+* ^ Client side rendering — Normally when using React, your browser will download a minimal HTML page, and the content will be filled in by JavaScript.
+* ^ With Server side rendering, the initial content is generated on the server, so your browser can download a page with HTML content already in place. Updates to the content are still handled in the browser.
 
 ### Serving React Server Side (Link 3)
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
