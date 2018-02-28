@@ -1,15 +1,9 @@
-React
-
-***
+# React
 
 * Notes...
 
-
 ***
-
 
 React-Router
-
-***
 
 * Notes...
