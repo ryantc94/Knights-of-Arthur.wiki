@@ -39,7 +39,27 @@
 * ^ Static Routing: Routes are defined in server before render
 * https://github.com/ReactTraining/history
 
+* <BrowseRouter>
 
+* <Link to=[{object}|'string'] replace=bool innerRef={function} attributes>
+* ^ to: can be a string for the new location or an object with {pathName, search, hash, state}
+* ^ replace: replaces previous item on history stack
+* ^ innerRef: callback?
+* can pass attributes
+
+* <NavLink>
+
+* <Redirect>
+
+* <Route path='string' exact=bool strict=bool sensitive=bool component|render|children>
+* ^Renders a component when a <Location> matches a <Route> path
+
+* Location
+* ^ The router will provide you with a location object in a few places:
+Route component as this.props.location
+Route render as ({ location }) => ()
+Route children as ({ location }) => ()
+withRouter as this.props.location
 
 ## Links
 ***
