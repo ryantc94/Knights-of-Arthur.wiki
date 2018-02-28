@@ -25,7 +25,7 @@
 
 * React Router is dynamic Routing
 * Dynamic Routing vs Static Routing
-* ^ Link 2
+* ^ Link 2 (Look at the second answer, the first answer touches upon a different point about React-Router and not about Dynamic Routing (kinda but not really, more like dynamically creating React-Router routes)...
 * ^ Dynamic Routing: 
 * ^ Static Routing: 
 
