@@ -4,9 +4,13 @@ uhhhh... when reading this each ^ refers to the level of parent bullet its refer
 * ^ remember that TCP/IP intercepts HTTP requests/response and encodes that to send over the hardware protocol
 * ^ thus when Joe had us work on Net Module we had to decode the encoded HTTP request/response to parse it
 
+***
+
 * HTTP Module is built off of Net Module
 * ^ http.createServer creates and returns a http.Server object
 * ^^ http.Server object has methods for listening to connections and so forth
+
+***
 
 * Express is built off of HTTP Module
 * ^ app = express() returns a function (I think...)
