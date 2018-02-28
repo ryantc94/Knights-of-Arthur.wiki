@@ -66,3 +66,4 @@ withRouter as this.props.location
 1. https://github.com/facebook/react/issues/9681
 2. https://stackoverflow.com/questions/46096518/what-exactly-is-dynamic-routing-in-reactjs
 3. https://medium.com/styled-components/the-simple-guide-to-server-side-rendering-react-with-styled-components-d31c6b2b8fbf
+4. https://www.fullstackreact.com/30-days-of-react/
