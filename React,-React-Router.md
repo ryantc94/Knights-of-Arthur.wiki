@@ -4,6 +4,12 @@
 * TODO: Should read about the virtual DOM and take notes...
 * 'index.js is the standard way to mount a React application into the DOM.' - Link 3
 
+### Serving React Server Side (Link 3)
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+* http://wesbos.com/template-strings-html/
+* ... I did not know you could just write HTML into a constant and then just give that to the DOM in the html property with javascript.
+* This relies on webpack to compile (static?) files
+
 ***
 
 ## React-Router
