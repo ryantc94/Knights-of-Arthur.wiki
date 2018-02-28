@@ -1,3 +1,4 @@
+uhhhh... when reading this each ^ refers to the level of parent bullet its referring to... just a reference
 
 * Net Module is low level module that creates TCP/IP servers/client
 * ^ remember that TCP/IP intercepts HTTP requests/response and encodes that to send over the hardware protocol
