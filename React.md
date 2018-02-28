@@ -32,29 +32,29 @@
 
 ## React-Router
 
-* React Router is dynamic Routing
+#### React Router is dynamic Routing
 * Dynamic Routing vs Static Routing
 * ^ Link 2 (Look at the second answer, the first answer touches upon a different point about React-Router and not about Dynamic Routing (kinda but not really, more like dynamically creating React-Router routes)...
 * ^ Dynamic Routing: Routes are determined after render and know which component to render
 * ^ Static Routing: Routes are defined in server before render
 * https://github.com/ReactTraining/history
 
-* BrowseRouter
+#### BrowseRouter
 
-* Link to=[{object}|'string'] replace=bool innerRef={function} attributes
+#### Link to=[{object}|'string'] replace=bool innerRef={function} attributes
 * ^ to: can be a string for the new location or an object with {pathName, search, hash, state}
 * ^ replace: replaces previous item on history stack
 * ^ innerRef: callback?
 * can pass attributes
 
-* NavLink
+#### NavLink
 
-* Redirect
+#### Redirect
 
-* Route path='string' exact=bool strict=bool sensitive=bool component|render|children
+#### Route path='string' exact=bool strict=bool sensitive=bool component|render|children
 * ^Renders a component when a <Location> matches a <Route> path
 
-* Location
+#### Location
 * ^ The router will provide you with a location object in a few places:
 Route component as this.props.location
 Route render as ({ location }) => ()
