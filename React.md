@@ -28,7 +28,8 @@
 
 ## Create-React-App
 
-***
+* react-script is the engine that starts react.
+* is webpack in the only way to run a react server and test for development?...
 
 ## React-Router
 
