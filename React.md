@@ -18,7 +18,7 @@
 ### Serving React Client Side
 * Look at Create-React-App I think it scaffolds a client side react app by default
 
-###Virtual DOM
+### Virtual DOM
 * https://hackernoon.com/virtual-dom-in-reactjs-43a3fdb1d130
 * Basically React keeps a DOM object called the Virtual DOM and a version of the previous snapshot of the Virtual DOM. Once a change is made React will batch the changes, and revise the DOM only at the point it was changed with the batch of modifications.
 
@@ -26,7 +26,20 @@
 
 ## Webpack 
 
-* notes...
+1. Entry
+* Specify entry with 'entry:' property
+* From entry it outputs dependencies into 'bundles'
+
+2. Output
+* Specify output with 'output:' property
+* Tells webpack where to output 'bundles' and what to name them
+
+3. Loader
+* 
+
+4. Plugin
+
+
 
 ***
 
