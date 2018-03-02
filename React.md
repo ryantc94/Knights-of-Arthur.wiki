@@ -18,6 +18,10 @@
 ### Serving React Client Side
 * Look at Create-React-App I think it scaffolds a client side react app by default
 
+###Virtual DOM
+* https://hackernoon.com/virtual-dom-in-reactjs-43a3fdb1d130
+* Basically React keeps a DOM object called the Virtual DOM and a version of the previous snapshot of the Virtual DOM. Once a change is made React will batch the changes, and revise the DOM only at the point it was changed with the batch of modifications.
+
 ***
 
 ## Webpack 
@@ -30,6 +34,7 @@
 
 * react-script is the engine that starts react.
 * is webpack in the only way to run a react server and test for development?...
+* ^ check webpack-dev-server
 
 ## React-Router
 
