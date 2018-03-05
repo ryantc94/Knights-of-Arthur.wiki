@@ -33,7 +33,7 @@
 ### Client Socket Object
 * var socket = io() - gives back a socket object
 * socket.on('event name', call back)
-* socket.emit('event name', message) - send message to server
+* socket.emit('event name', message) - send message to server, can send back custom event
 * (I this emits are used inside on? [seems like it in versoza's notes as well])
 
 ## Development
