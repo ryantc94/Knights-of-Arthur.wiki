@@ -14,7 +14,7 @@
 ### Server Object
 
 * var socketServer = require('socket.io')({http server})
-* ^socketServer.on - registers a callback, that is passed a socket object, during an event (is listening)
+* ^socketServer.on - registers a callback, that is passed a socket object (only connect event is passed a socket object?), during an event (is listening)
 * ^^ 'connect' someone connect to server
 * ^^ 'disconnect' someone disconnected from server
 * ^^ the passed in socket object has methods for it as well
