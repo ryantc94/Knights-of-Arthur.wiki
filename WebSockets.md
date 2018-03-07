@@ -39,3 +39,7 @@
 ## Development
 *The development server automatically serves up the client-side library at: /socket.io/socket.io.js
 
+***
+## Extra Resources
+1. https://stackoverflow.com/questions/3329641/how-do-multiple-clients-connect-simultaneously-to-one-port-say-80-on-a-server
+2. https://www.valentinog.com/blog/socket-io-node-js-react/
