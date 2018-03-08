@@ -1,4 +1,4 @@
-## React
+## React Development
 
 * Remember React is a JavaScript library, on the low-level I think its just creating the DOM by adding to the document.() ...
 * TODO: Should read about the virtual DOM and take notes...
@@ -22,7 +22,9 @@
 * https://hackernoon.com/virtual-dom-in-reactjs-43a3fdb1d130
 * Basically React keeps a DOM object called the Virtual DOM and a version of the previous snapshot of the Virtual DOM. Once a change is made React will batch the changes, and revise the DOM only at the point it was changed with the batch of modifications.
 
-## Forms in React
+## React Coding
+
+### Forms in React
 * https://goshakkk.name/instant-form-fields-validation-react/
 * https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
 
