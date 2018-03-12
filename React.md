@@ -22,20 +22,23 @@
 * https://hackernoon.com/virtual-dom-in-reactjs-43a3fdb1d130
 * Basically React keeps a DOM object called the Virtual DOM and a version of the previous snapshot of the Virtual DOM. Once a change is made React will batch the changes, and revise the DOM only at the point it was changed with the batch of modifications.
 
-***
-
 ## React Coding
 
 ### Forms in React
+
+#### Controlled vs Uncontrolled
+
+Uncontrolled
+* Basically grabbing value of input from input field using 'ref'
+//TODO: look up more info on ref
+
+Controlled
+* Accepts current value as a prop, and then the handler causes the form to be re-rendered every time with new value. This way state is always up to date.
+
+
+
 * https://goshakkk.name/instant-form-fields-validation-react/
 * https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
-
-### Lifting State in React
-* Very similar to how you make inputs controlled/uncontrolled.
-* You pass a function to a component through props. The component will call that function when needed, and the function in the parent setState of this. Also needs bind... so look into that...
-
-### 'this' in React
-* https://medium.freecodecamp.org/react-binding-patterns-5-approaches-for-handling-this-92c651b5af56
 
 ***
 
