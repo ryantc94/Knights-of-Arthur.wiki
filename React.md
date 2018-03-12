@@ -28,6 +28,10 @@
 * https://goshakkk.name/instant-form-fields-validation-react/
 * https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
 
+### Lifting State in React
+* Very similar to how you make inputs controlled/uncontrolled.
+* You pass a function to a component through props. The component will call that function when needed, and the function in the parent setState of this.
+
 ***
 
 ## Webpack 
