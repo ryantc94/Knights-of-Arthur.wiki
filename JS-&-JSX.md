@@ -1,7 +1,7 @@
 https://www.smashingmagazine.com/2014/01/understanding-javascript-function-prototype-bind/
 
 
-## 'this' in JS and React
+## 'this' in JS
 * All functions have properties, when a function executes it gets the 'this' property.
 * ^ 'this' property is a variable with the value of the object that invokes the function where 'this' is used
 * ^ 'this' always refers to an object, the object that invokes the function that uses this
