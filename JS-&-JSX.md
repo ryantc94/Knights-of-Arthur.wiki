@@ -5,8 +5,8 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 ## Functions
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 * ^call, apply, bind
-* > var f3 = function myName() {};
-> f3.name
+> var f3 = function myName() {};
+  f3.name
 'myName'
 ... you can do this but I don't see how its useful
 
