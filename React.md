@@ -34,6 +34,9 @@
 * Very similar to how you make inputs controlled/uncontrolled.
 * You pass a function to a component through props. The component will call that function when needed, and the function in the parent setState of this. Also needs bind... so look into that...
 
+### 'this' in React
+* https://medium.freecodecamp.org/react-binding-patterns-5-approaches-for-handling-this-92c651b5af56
+
 ***
 
 ## Webpack 
