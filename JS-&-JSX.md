@@ -67,13 +67,18 @@ class foo {
     static staticMethod(){}
 // 3. Prototype method: are properties of the class prototype and are usually methods and inherited by instances of the class
     protoTypeMethod(){}
+    // some method names can be special like iterable (look it up) also look up generator methods
+    ['dynamicName'](){}
+// 4. get and set methods
+    get getter(){}
+    set setter(value){}
 }
 ```
 * Static data properties are not supported yet, so instead you can do it by putting the data on 'this'
 ```javascript
 class Point {
     constructor(x, y) {
-        //The this refers to the object that instantiates a new Point object
+        //In a constructor function this does not have a value. It is a substitute for the new object. The value of this will become the new object when a new object is created.        
         this.x = x;
         this.y = y;
     }
@@ -91,6 +96,16 @@ class Point {
     }
 }
 ```
+
+#### Subclassing
+* 'extends' keyword lets you create a subclass of an existing constructor
+* Base class: is a class without extends (like a parent class)
+* Derived class: is a class with extends
+* 'super' can be used in 2 ways:
+1. in a constructor to make the super-constructor call
+2. inside method definitions in order to reference super-properties
+* Static methods are inherited and can be called with super
+* In a derived class super() must come before this in a constructor and the constructor must have a super()
 * 
 
 ### 'this' in JS
