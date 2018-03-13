@@ -2,14 +2,19 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 
 ## JavaScript
 
-#### JS Expression vs. Statement
-* JS Expressions: an expression is any valid set of literals, variables, operators, and expressions that evaluates to a single value. The value may be a number, a string, or a logical value.
-
-* JS Statements: like if loops and what not (actions)
+### JS Expression vs. Statement
+* JS Expressions: Expressions produce values. They are function arguments, the right side of an assignment, etc
+```javascript
+3 * 7
+```
+* JS Statements: Statements “do things.” A program is a sequence of statements. Here is an example of a statement, which declares (creates) a variable foo
+```javascript
+var foo;
+```
 
 * TODO:// look at this more since JSX {} allows JS expressions only
 
-#### Functions
+### Functions
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 * ^call, apply, bind
 > var f3 = function myName() {};
@@ -38,17 +43,17 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 
 * You can simulate Named Parameters by using an object literal {}
 
-#### ES6 Arrow Functions
+### ES6 Arrow Functions
 * 
 
-#### 'this' in JS
+### 'this' in JS
 * All functions have properties, when a function executes it gets the 'this' property.
 * ^ 'this' property is a variable with the value of the object that invokes the function where 'this' is used
 * ^ 'this' always refers to an object, the object that invokes the function that uses this
 * When code is executed on browser all functions and variables are defined on 'window' object, so when this is used in a global function it refers to window.
 * ^ Note that when we use strict mode, this holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
 
-#### bind, apply, and call
+### bind, apply, and call
 1. Bind: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
 
 2. Call: calls a function with a given 'this' property and arguments.
@@ -57,8 +62,8 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 
 * why is using an arrow function make it so we don't need to bind methods in the constructor in order to use as event handlers (react question)?
 
-#### map, reduce, filter
-1. Map
+### map, reduce, filter
+1. Map: 
 
 2. Reduce
 
@@ -72,7 +77,7 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 * "" and {js} can be used for attributes
 * JSX can be line separated, however when doing this, it is recommended to wrap it in parentheses to avoid the pitfalls of automatic semicolon insertion.
 
-#### JSX Under the Hood
+### JSX Under the Hood
 * JSX evaluates to JS objects (which is why it can be stored as a JS variable)
 * JSX is compiled down to React.CreateElement()
 * Basically React.CreateElement creates code like this (this is why you need to import React when using JSX)
@@ -92,7 +97,7 @@ const element = {type: 'h1', props: {className: "hi", children: "hi"}};
 * ^ That is why components must be capitalized
 * JSX tag also recognizes dot notation i.e <Component.Child />, but not bracket notation i.e <Component[x]> (it doesn't recognize JS expressions)
 
-#### Props in JSX
+### Props in JSX
 * Props default to true if not given a value i.e the require in forms
 * Props can be passed as a spread operator and de-structuring can prevent certain props from being passed
 ```javascript
@@ -102,7 +107,7 @@ const element = <Component {...props} />
 const props = {x, ...other}
 const element = <Component {...other} />
 ```
-#### JSX Children
+### JSX Children
 
 * Content between JSX opening and closing tags is placed in special props: 'props.children'
 * JSX removes white space
