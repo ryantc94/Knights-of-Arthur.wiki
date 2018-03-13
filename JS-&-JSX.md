@@ -38,7 +38,57 @@ var foo;
 
 * You can simulate Named Parameters by using an object literal {}
 
+### Objects and Inheritance
+*
+
 ### ES6 Arrow Functions
+* 
+
+### ES6 Classes JS
+* Classes are not hoisted
+
+#### 2 ways to define a class
+1. Class expression: ```javascript
+                    //[this name is optional]
+const MyClass = class mine{};```
+2. Class declaration: ```javascript
+class MyClass {}
+```
+#### Class Body
+* Can only contain methods, not data
+* 3 types of methods
+```javascript
+class foo {
+// 1. The constructor: defines the function that represents the class
+    constructor(){}
+// 2. Static: static properties (or class properties) are properties of the class itself
+    static staticMethod(){}
+// 3. Prototype method: are properties of the class prototype and are usually methods and inherited by instances of the class
+    protoTypeMethod(){}
+}
+```
+* Static data properties are not supported yet, so instead you can do it by putting the data on 'this'
+```javascript
+class Point {
+    constructor(x, y) {
+        //The this refers to the object that instantiates a new Point object
+        this.x = x;
+        this.y = y;
+    }
+}
+Point.ZERO = new Point(0, 0);
+
+//or a static getter
+class Point {
+    constructor(x, y) {
+        this.x = x;
+        this.y = y;
+    }
+    static get ZERO() {
+        return new Point(0, 0);
+    }
+}
+```
 * 
 
 ### 'this' in JS
@@ -59,6 +109,18 @@ var foo;
 2. **Reduce**: applies a callback on an accumulator and each element in array and returns single value, the accumulator should be in callback parameters i.e (accumulator, nextElement)
 * ^If no initial value is supplied, the first element in the array will be used^
 3. **Filter**: returns a new array with the elements in the original array that pass the callback
+
+### Callback Functions + Async
+* While the execution of JavaScript is blocking, I/O operations are not.
+* 
+
+https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
+https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
+
+
+### Promises
+
+### Async Await
 
 ***
 
