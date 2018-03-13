@@ -2,6 +2,10 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 
 ### JavaScript
 
+* JS Expressions: an expression is any valid set of literals, variables, operators, and expressions that evaluates to a single value. The value may be a number, a string, or a logical value.
+
+* JS Statements: like if loops and what not (actions)
+
 ## Functions
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 * ^call, apply, bind
@@ -60,3 +64,29 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 ***
 
 ### JSX
+
+* You can embed any JavaScript expression in JSX by wrapping it in curly braces {}.
+* "" and {js} can be used for attributes
+* JSX can be line separated, however when doing this, it is recommended to wrap it in parentheses to avoid the pitfalls of automatic semicolon insertion.
+
+* JSX evaluates to JS objects
+* JSX is compiled down to React.CreateElement()
+* Basically React.CreateElement creates code like this (this is why you need to import React when using JSX)
+
+```javascript
+//JSX           [JSX Part ..............]
+const element = <div name="hi"> hi </div>
+
+//React.CreateElement [children will be null if no children]
+const element = React.CreateElement("hi", {className:"hi"} ,"hi")
+
+//Output of Both (React Element)
+const element = {type: 'h1', props: {className: "hi", children: "hi"}};
+```
+
+* When a JSX tag is capitalized it indicates that it is a React Component i.e <Component />
+* ^ That is why components must be capitalized
+* JSX also recognizes dot notation i.e <Component.Child />, but not bracket notation i.e <Component[x]>
+
+
+* JSX Prevents Injection Attacks ... huh look into this
