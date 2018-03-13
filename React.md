@@ -26,47 +26,48 @@
 
 ### React Elements
 * Are UI objects and are immutable it represents the UI at single point in time 
-* i.e const element = (<div> hi </div>
-                       <div> next line </div>);
+
+### React Components
+* Class components should always call the base constructor with props... (WHY?)
 
 ### Forms in React
 
-#### Controlled vs Uncontrolled
+### Controlled vs Uncontrolled
 
-Uncontrolled
+#### Uncontrolled
 * Basically grabbing value of input from input field using 'ref'
 //TODO: look up more info on ref
 
-Controlled
+#### Controlled
 * Accepts current value as a prop, and then the handler causes the form to be re-rendered every time with new value. This way state is always up to date.
 
 * https://goshakkk.name/instant-form-fields-validation-react/
 * https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
 
-### Managing State
+### Managing State and Lifecycle
+* this.props is added by React and this.state is special
+* this.setState({}) causes React to re-render the component
+* React may batch multiple setState() calls into a single update for performance, so you can't depend on state or props being the value you want after setState()
+* ^ fix for this: can use the callback option of setState that takes (prevState, props)
+
 * It seems like only UI changes should be considered state changes and it is bad practice to store data as state.
 * Usually state is managed by the most common ancestor or a managing component that is higher up. State is then passed down as props and updates are based back up through function props.
 
-* 
+* To lift state up to the most common ancestor: 
 
 ***
 
 ## Webpack 
 
-1. Entry
+1. **Entry**
 * Specify entry with 'entry:' property
 * From entry it outputs dependencies into 'bundles'
-
-2. Output
+2. **Output**
 * Specify output with 'output:' property
 * Tells webpack where to output 'bundles' and what to name them
-
-3. Loader
+3. **Loader**
 * 
-
-4. Plugin
-
-
+4. **Plugin**
 
 ***
 
