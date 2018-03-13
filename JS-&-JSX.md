@@ -12,8 +12,6 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 var foo;
 ```
 
-* TODO:// look at this more since JSX {} allows JS expressions only
-
 ### Functions
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 * ^call, apply, bind
@@ -22,15 +20,12 @@ var foo;
 'myName'
 ... you can do this but I don't see how its useful
 
-
-
 * Defining Function
 1. Function expression: i.e var x = function() {}
 * ^ when not given a name it is referred to as Anonymous Functions, vs when it is given a name and used for recursion.
 2. Function declaration: i.e function x() {}
 * ^ completely Hoisted
 3. Function constructor: i.e new Function('x', 'y', 'return x+y') ... evaluates the strings as a function
-
 
 * 3 ways to call a function
 1. Normally
@@ -54,20 +49,16 @@ var foo;
 * ^ Note that when we use strict mode, this holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
 
 ### bind, apply, and call
-1. Bind: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
-
-2. Call: calls a function with a given 'this' property and arguments.
-
-3. Apply: calls a function with a given 'this' property and argument as an array.
-
+1. **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
+2. **Call**: calls a function with a given 'this' property and arguments.
+3. **Apply**: calls a function with a given 'this' property and argument as an array.
 * why is using an arrow function make it so we don't need to bind methods in the constructor in order to use as event handlers (react question)?
 
-### map, reduce, filter
-1. Map: 
-
-2. Reduce
-
-3. Filter
+### map, reduce, filter (Array Methods)
+1. **Map**: returns a new array with the results of applying a callback to each element in original array 
+2. **Reduce**: applies a callback on an accumulator and each element in array and returns single value, the accumulator should be in callback parameters i.e (accumulator, nextElement)
+* ^If no initial value is supplied, the first element in the array will be used^
+3. **Filter**: returns a new array with the elements in the original array that pass the callback
 
 ***
 
