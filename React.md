@@ -24,6 +24,11 @@
 
 ## React Coding
 
+### React Elements
+* Are UI objects and are immutable it represents the UI at single point in time 
+* i.e const element = (<div> hi </div>
+                       <div> next line </div>);
+
 ### Forms in React
 
 #### Controlled vs Uncontrolled
@@ -35,10 +40,14 @@ Uncontrolled
 Controlled
 * Accepts current value as a prop, and then the handler causes the form to be re-rendered every time with new value. This way state is always up to date.
 
-
-
 * https://goshakkk.name/instant-form-fields-validation-react/
 * https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
+
+### Managing State
+* It seems like only UI changes should be considered state changes and it is bad practice to store data as state.
+* Usually state is managed by the most common ancestor or a managing component that is higher up. State is then passed down as props and updates are based back up through function props.
+
+* 
 
 ***
 
