@@ -121,11 +121,10 @@ function TodoList() {
   );
 }
 ```
-
+* JSX can take calls backs such as for handling events (well a callback is just a function expression so... kinda reasonable)
+* {true}, {false}, {undefined}, and {null} are not rendered but falsey values such as '0' are, so make sure in conditional rendering to convert to boolean, and if you want the actual word to make it a String()
 
 * React render can also return an array of elements (???)
-
-
 
 * JSX Prevents Injection Attacks ... huh look into this
 * HTML unescaped?
