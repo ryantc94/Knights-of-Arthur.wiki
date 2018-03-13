@@ -48,10 +48,12 @@ var foo;
 * Classes are not hoisted
 
 #### 2 ways to define a class
-1. Class expression: ```javascript
+1. Class expression: 
+```javascript
                     //[this name is optional]
 const MyClass = class mine{};```
-2. Class declaration: ```javascript
+2. Class declaration: 
+```javascript
 class MyClass {}
 ```
 #### Class Body
