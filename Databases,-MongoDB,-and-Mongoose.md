@@ -29,7 +29,7 @@ MongoDB
   Shell Commands
  
   - show databases
-  - use db
+  - use [database] <- adds a database
   - show collections
   - db.dropDatabase()
   - db.collectionName.drop()
