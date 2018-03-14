@@ -28,7 +28,7 @@
 * Are UI objects and are immutable it represents the UI at single point in time 
 
 ### React Components
-* Functional components take props through parameter ... why doesnt class need to???
+* Functional components take props through parameter ... why doesnt class need to??? has to do with extending React.Component probably
 * Class components should always call the base constructor with props... (WHY?)
 
 ### Forms in React
