@@ -33,8 +33,6 @@
 
 ### Forms in React
 
-### Controlled vs Uncontrolled
-
 #### Uncontrolled
 * Basically grabbing value of input from input field using 'ref'
 //TODO: look up more info on ref
@@ -55,6 +53,56 @@
 * Usually state is managed by the most common ancestor or a managing component that is higher up. State is then passed down as props and updates are based back up through function props.
 
 * To lift state up to the most common ancestor: 
+
+### Higher Order Components Pattern (needs more review...)
+https://reactjs.org/docs/higher-order-components.html
+
+* (This is kinda hard to understand because i still don't get the bind and handle change thing too much)
+* A higher order component is a function that takes a component and returns another component.
+* Used for components that share a pattern.
+```javascript
+//Create a function that takes in a component and callback
+function hoc(component, selectedData) {
+   return class extends React.Component {
+      ...
+      render(){
+         return <Component data={} {...props} /> 
+      }
+   }
+}
+
+//Pass component and common function to HOC
+var highOrderFunction = hoc(component, callback);
+```
+* Don't mutate the original component, meaning don't mutate its prototype. Instead use composition meaning wrapping the component
+* HOCs use containers as part of their implementation. You can think of HOCs as parameterized container component definitions.
+* HOCs should pass through props that are unrelated to its specific concern.
+* Redux connect is a HOF that returns an HOC.
+* By convention choose a displayName that easily lets you know the component is from an HOC for debugging
+* Because React determines whether to re-render a component based on component ID (reconciliation), you can't use HOC in the render, or else it'll always be different and always unmount it
+
+* HOC doesn't bring over static methods from original so the work around is this:
+```javascript
+function enhance(WrappedComponent) {
+  class Enhance extends React.Component {/*...*/}
+  // Must know exactly which method(s) to copy :(
+  Enhance.staticMethod = WrappedComponent.staticMethod;
+  return Enhance;
+}
+
+//or to export the static method
+// Instead of...
+MyComponent.someFunction = someFunction;
+export default MyComponent;
+
+// ...export the method separately...
+export { someFunction };
+
+// ...and in the consuming module, import both
+import MyComponent, { someFunction } from './MyComponent.js';
+```
+
+* Refs aren't passed through .... (look into this)
 
 ***
 
