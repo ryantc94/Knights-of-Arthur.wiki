@@ -180,6 +180,7 @@ const element = <Component {...other} />
 ### JSX Children
 
 * Content between JSX opening and closing tags is placed in special props: 'props.children'
+_This special children props can be used as a pattern for React to not have to pass a bunch of props through a parent to get to a child_
 * JSX removes white space
 * {} allows JS expressions to be JSX children as well so you can do stuff like this
 ```javascript
