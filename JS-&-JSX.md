@@ -39,7 +39,7 @@ var foo;
 * You can simulate Named Parameters by using an object literal {}
 
 ### Objects and Inheritance
-*
+* es6 object shorthand instantiating... (functional components)
 
 ### ES6 Arrow Functions
 * 
