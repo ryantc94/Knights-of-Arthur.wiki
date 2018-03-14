@@ -12,4 +12,6 @@ http://www.restapitutorial.com/lessons/whatisrest.html
 5. Layered System: Restful architecture could have multiple layers of software, client doesn't know if resource comes back from cache or database. Client only knows API and response representation.
 6. Code on Demand (optional): From a restful service stand point, the server can transfer logic to the client. Such as executable JS snippets.
 
-* Compliance of these 6 constraints allows: scalability, simplicity, modifiability, visibility, portability, and reliability
+* Compliance of these 6 constraints allows: scalability, simplicity, modifiability, visibility, portability, and reliability 
+
+# SOAP  ?????
