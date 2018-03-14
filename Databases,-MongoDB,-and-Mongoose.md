@@ -54,7 +54,7 @@ Mongoose
   Steps:
  
   Create file called db.js
- 
+  ```javascript
   const mongoose = require(‘mongoose’);
   mongoose.connect(‘mongodb://localhost/catdb);
  
@@ -87,6 +87,7 @@ Mongoose
   res.redirect
   })
   })
+  ```
  
   Embedding Documents
  
