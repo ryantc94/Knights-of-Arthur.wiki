@@ -107,8 +107,46 @@ import MyComponent, { someFunction } from './MyComponent.js';
 * Refs aren't passed through .... (look into this)
 
 ### Render Props
+* A component with a render prop takes a function that returns a React element and calls it instead of implementing its own render logic.
+* Basically Render props is important because you can tell a component what to render inside its render function, so its rendering becomes more dynamic instead of having to hardcode the children in the rendering function.
+* Also this helps deal with passing props down since when you use the render prop you can pass the parent state to the dynamically rendered prop and have the child component expect some props
+* More concretely, a render prop is a function prop that a component uses to know what to render.
+```javascript
+class X extends React.Component {
+   render (
+       <div> hi </div>
+   )
+}
 
+class Y extends React.Component {
+   render (
+       <div>
+          {this.props.render(this.state)}
+       </div>
+   )
+}
 
+class Z extends React.Component {
+   render (
+      <div>
+          //seems kinda weird but basically the parent component is using the call back to pass state to this rendered prop
+          <Y render={state => <X state={state} />}/>
+      </div>
+   )
+}
+```
+* HOC + Render Props???
+
+* It’s important to remember that just because the pattern is called “render props” you don’t have to use a prop named render to use this pattern, any prop that is a function that a component uses to know what to render is technically a “render prop”.
+* So instead of using render props you can use children props instead, and not even refer to it as a prop but just put it as a JSX child
+```javascript
+<Component>
+    {state => <div> {state.x} {state.y} </div>}
+</Component>
+```
+* https://cdb.reacttraining.com/use-a-render-prop-50de598f11ce
+
+### Cross Cutting Concerns
 
 ***
 
