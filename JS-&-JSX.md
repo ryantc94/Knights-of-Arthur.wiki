@@ -39,7 +39,20 @@ var foo;
 * You can simulate Named Parameters by using an object literal {}
 
 ### Objects and Inheritance
+http://speakingjs.com/es5/ch17.html#prototype_relationship
+
+* A key/value entry in an object is referred to as a _**property**_, where the key can only be a string but the value can be anything.
+
+3 types of Property
+1. Properties: mapping from string to value.
+2. Accessors: accessors allow you to compute the values of properties i.e Getter Setter
+3. Internal Properties
+
+#### Object Literals
+* 
+
 * es6 object shorthand instantiating... (functional components)
+
 
 ### ES6 Arrow Functions
 * 
@@ -141,8 +154,9 @@ class Point {
 3. **Filter**: returns a new array with the elements in the original array that pass the callback
 
 ### Callback Functions + Async
-* While the execution of JavaScript is blocking, I/O operations are not.
-* 
+* While the execution of JavaScript is blocking (is single-threaded), I/O operations are not.
+* Callbacks are asynchronous, look at setTimeout inside functions as an example, callbacks will wait to be fired until a response is received.
+* ^ Node, for example, is built entirely on an asynchronous concept and uses callbacks extensively.
 
 https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
