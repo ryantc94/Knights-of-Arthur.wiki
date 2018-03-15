@@ -44,7 +44,7 @@ var foo;
 ### ES6 Arrow Functions
 * 
 
-### ES6 Classes JS
+### ES6 Classes JS (this is built of Prototyping the Objects and Inheritance section)
 * Classes are not hoisted
 
 #### 2 ways to define a class
@@ -63,7 +63,7 @@ class MyClass {}
 class foo {
 // 1. The constructor: defines the function that represents the class
     constructor(){}
-// 2. Static: static properties (or class properties) are properties of the class itself
+// 2. Static: static properties (or class properties) are properties of the class itself, Static method calls are made directly on the class and are not callable on instances of the class.
     static staticMethod(){}
 // 3. Prototype method: are properties of the class prototype and are usually methods and inherited by instances of the class
     protoTypeMethod(){}
@@ -78,7 +78,7 @@ class foo {
 ```javascript
 class Point {
     constructor(x, y) {
-        //In a constructor function this does not have a value. It is a substitute for the new object. The value of this will become the new object when a new object is created.        
+        //In a constructor function this does not have a value. It is a substitute for the new object. The value of 'this' will become the new object when a new object is created.        
         this.x = x;
         this.y = y;
     }
@@ -97,16 +97,29 @@ class Point {
 }
 ```
 
+#### Methods within Constructors
+* 
+
 #### Subclassing
 * 'extends' keyword lets you create a subclass of an existing constructor
 * Base class: is a class without extends (like a parent class)
 * Derived class: is a class with extends
-* 'super' can be used in 2 ways:
+
+* '_**super**_' can be used in 2 ways:
 1. in a constructor to make the super-constructor call
 2. inside method definitions in order to reference super-properties
 * Static methods are inherited and can be called with super
 * In a derived class super() must come before this in a constructor and the constructor must have a super()
-* 
+
+* http://exploringjs.com/es6/ch_classes.html#_overriding-the-result-of-a-constructor (i dont see the use case for this)
+
+* If you don't specify a constructor, then in a non derived class the constructor will be empty and in a derived class the constructor will grabs super args
+
+* In es6 you can now subclass build-in classes, such as Error, Array, ...etc
+
+#### Private Data in Classes
+
+* To Be Continued...  
 
 ### 'this' in JS
 * All functions have properties, when a function executes it gets the 'this' property.
