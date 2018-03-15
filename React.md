@@ -40,29 +40,6 @@ https://medium.com/@ericchurchill/the-react-source-code-a-beginners-walkthrough-
 * Functional components take props through parameter ... why doesnt class need to??? has to do with extending React.Component probably
 * Class components should always call the base constructor with props... (WHY?)
 
-### Forms in React
-
-#### Uncontrolled
-* Basically grabbing value of input from input field using 'ref'
-//TODO: look up more info on ref
-
-#### Controlled
-* Accepts current value as a prop, and then the handler causes the form to be re-rendered every time with new value. This way state is always up to date.
-
-* https://goshakkk.name/instant-form-fields-validation-react/
-* https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
-
-### Managing State and Lifecycle
-* this.props is added by React and this.state is special
-* this.setState({}) causes React to re-render the component
-* React may batch multiple setState() calls into a single update for performance, so you can't depend on state or props being the value you want after setState()
-* ^ fix for this: can use the callback option of setState that takes (prevState, props)
-
-* It seems like only UI changes should be considered state changes and it is bad practice to store data as state.
-* Usually state is managed by the most common ancestor or a managing component that is higher up. State is then passed down as props and updates are based back up through function props.
-
-* To lift state up to the most common ancestor: 
-
 ### Higher Order Components Pattern (needs more review...)
 https://reactjs.org/docs/higher-order-components.html
 
@@ -155,6 +132,29 @@ class Z extends React.Component {
 * https://cdb.reacttraining.com/use-a-render-prop-50de598f11ce
 
 ### Cross Cutting Concerns
+
+### Forms in React
+
+#### Uncontrolled
+* Basically grabbing value of input from input field using 'ref'
+//TODO: look up more info on ref
+
+#### Controlled
+* Accepts current value as a prop, and then the handler causes the form to be re-rendered every time with new value. This way state is always up to date.
+
+* https://goshakkk.name/instant-form-fields-validation-react/
+* https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
+
+### Managing State and Lifecycle
+* this.props is added by React and this.state is special
+* this.setState({}) causes React to re-render the component
+* React may batch multiple setState() calls into a single update for performance, so you can't depend on state or props being the value you want after setState()
+* ^ fix for this: can use the callback option of setState that takes (prevState, props)
+
+* It seems like only UI changes should be considered state changes and it is bad practice to store data as state.
+* Usually state is managed by the most common ancestor or a managing component that is higher up. State is then passed down as props and updates are based back up through function props.
+
+* To lift state up to the most common ancestor: 
 
 ***
 
