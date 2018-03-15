@@ -133,6 +133,8 @@ class Z extends React.Component {
 
 ### Cross Cutting Concerns
 
+https://stackoverflow.com/questions/23700540/cross-cutting-concern-example
+
 ### Forms in React
 
 #### Uncontrolled
