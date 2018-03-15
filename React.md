@@ -25,6 +25,11 @@
 ***
 
 ## React Coding
+https://medium.com/@ericchurchill/the-react-source-code-a-beginners-walkthrough-i-7240e86f3030
+
+### React.createElement
+* JSX is basically syntactic sugar for React.createElement
+* ... it's all React.createElement the parent the children ALLL OF IT!!! ITS EVERYWHEREEEEEEE!!!!!
 
 ### React Elements
 * Are UI objects and are immutable it represents the UI at single point in time 
@@ -144,6 +149,7 @@ class Z extends React.Component {
     {state => <div> {state.x} {state.y} </div>}
 </Component>
 ```
+* Don't use render props with React.pureComponent
 * https://cdb.reacttraining.com/use-a-render-prop-50de598f11ce
 
 ### Cross Cutting Concerns
