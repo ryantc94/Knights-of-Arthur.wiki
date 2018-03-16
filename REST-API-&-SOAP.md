@@ -14,4 +14,6 @@ http://www.restapitutorial.com/lessons/whatisrest.html
 
 * Compliance of these 6 constraints allows: scalability, simplicity, modifiability, visibility, portability, and reliability 
 
+## Stateless Servers
+
 # SOAP  ?????
