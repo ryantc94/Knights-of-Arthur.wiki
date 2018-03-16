@@ -160,4 +160,21 @@ http://graphql.org/code/
 #### GraphQL Client Libraries
 >  Complexity is pushed to the server-side where powerful machines can take care of the heavy computation work. The client doesn’t have to know where the data that it fetches is actually coming from and can use a single, coherent and flexible API.
 
+* With imperative data fetching from a REST API, most applications will have to go through the following steps:
+1. construct and send HTTP request (e.g. with fetch in Javascript)
+2. receive and parse server response
+3. store data locally (either simply in memory or persistent)
+4. display data in the UI
 
+* With the ideal declarative data fetching approach, a client shouldn’t be doing more than the following two steps:
+1. describe data requirements
+2. display data in UI
+(... it'll still need to fetch right, make requests to the server? ... I don't really understand the above differences come back to this after)
+
+## Clients
+
+## Server
+
+## Tooling + Ecosystem
+
+## Security
