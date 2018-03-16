@@ -34,14 +34,64 @@ Context: You have page that displays 3 titles of a user's blog posts, and 3 foll
 * GraphQL is strongly typed, using its GraphQL Schema Definition Language (SDL), this schema serves as the contract between the client and the server to define how a client can access the data.
 
 ## GraphQL Core Concepts
+#### SDL
 * GraphQL has its own type system to define the schema (model) of an API, called SDL.
 ```
-//Name/Age are fields
-//! means that this field is required
-//A type can have many types
+- Name/Age are fields
+- ! means that this field is required
+- A type can have relationship with other types, in this case a one to many relationship with type Post
+
 type Person {
     name: String!,
     age: Int!
     posts: [Post!]!
 }
 ```
+* In REST Api data requirements to endpoints are are encoded in the URL connecting to the endpoint
+* Instead of having multiple endpoints, GraphQL only exposes a single endpoint
+* This means that the client needs to send more information to the server to get back the specific data it wants in what is called a _**query**_
+
+#### Query
+```
+- 'allPersons' is called a _**root field**_ of the query, everything after it is a _**payload**_ of the query
+{
+  allPersons {
+    name
+  }
+}
+```
+* It seems like returned data, the sub data is returned as an array
+
+* How does allPersons know to return data of Person type???
+
+* In GraphQL, each field can have zero or more arguments if that’s specified in the schema. Meaning that the query can have params that specify a certain response, like how many Persons to return and such.
+
+#### Mutations
+* With GraphQL, changes to data stored in the backend are called mutations
+* 3 types of mutations
+1. Creating new data
+2. Updating existing data
+3. Deleting existing data
+
+```
+Example of creating a new person
+Mutations are follow same structure as query except it starts with 'mutation' keyword
+You can query information as you mutate other information as well
+mutation {
+  createPerson(name:"Foo", age:"1") {
+    name,
+    age
+  }
+}
+```
+* GraphQL types have unique ids when server generates them so you can do this 
+```
+type Person {
+  id: ID!
+  name: String!
+  age: Int!
+}
+```
+#### Subscriptions
+* GraphQL allows for real time connections to servers, they call it _**subscriptions**_
+* When a client subscribes to an event it will hold a steady connection to the server, whenever that event happens it pushes data to the client
