@@ -1,1 +1,0 @@
-HTTP what is the difference between Get/Post/Put/Delete
