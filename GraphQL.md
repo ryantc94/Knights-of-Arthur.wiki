@@ -34,4 +34,14 @@ Context: You have page that displays 3 titles of a user's blog posts, and 3 foll
 * GraphQL is strongly typed, using its GraphQL Schema Definition Language (SDL), this schema serves as the contract between the client and the server to define how a client can access the data.
 
 ## GraphQL Core Concepts
-
+* GraphQL has its own type system to define the schema (model) of an API, called SDL.
+```
+//Name/Age are fields
+//! means that this field is required
+//A type can have many types
+type Person {
+    name: String!,
+    age: Int!
+    posts: [Post!]!
+}
+```
