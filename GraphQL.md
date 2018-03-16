@@ -1,4 +1,5 @@
 # Facebook's GraphQL
+http://facebook.github.io/graphql/October2016/
 
 * My understanding: so if when you're making changes to a website and you need new data you need to change the REST Api to return a different form of data, GraphQL disconnects this need by asking for specific data instead having the REST api do this for you.
 
@@ -94,4 +95,69 @@ type Person {
 ```
 #### Subscriptions
 * GraphQL allows for real time connections to servers, they call it _**subscriptions**_
-* When a client subscribes to an event it will hold a steady connection to the server, whenever that event happens it pushes data to the client
+* When a client subscribes to an event it will hold a steady connection to the server, whenever that event happens it pushes data to the client.
+```
+- Whenever a new person is added to the database this new person data is sent back to the client that subscribed to this information
+subscription {
+  newPerson {
+    name
+    age
+  }
+}
+
+#### Making a Schema (To tie it all together)
+* The _**schema**_ in GraphQL specifies the capabilities of the API and defines how clients can request the data, often seen as a contract between the server and client.
+* Generally a schema is in GraphQL is just a collection of types.
+* There are some special root types for GraphQL schemas, that are entry points for requests
+1. type Query {...}
+2. type Mutation {...}
+3. type Subscription {...}
+
+* Example for 'allPersons' query, 'createPerson' mutation, and 'newPerson' subscription we would need to create
+```
+type Query {
+  allPersons(last: Int): [Person!]!
+}
+type Mutation {
+  createPerson(name: String!, age: Int!): Person!
+}
+type Subscription {
+  newPerson: Person!
+}
+```
+## Architecture
+* GraphQL has been released only as a specification, so you can build your own GraphQL server.
+http://graphql.org/code/
+
+* Some ways to architect with GraphQL
+1. GraphQL server with a connected database
+![](https://i.imgur.com/kC0cFk7.png)
+> A standard greenfield architecture with one GraphQL server that connects to a single database.
+* In this setup you have on web server that implements GraphQL specifications.
+* When a query arrives at the GraphQL server, it reads its payload and gets required info from database. This is called _**resolving**_ the query.
+* It then constructs response according to specifications and sends to client.
+* GraphQL is transport-layer agnostic, meaning it can be potentially used with any network protocol.
+* GraphQL doesn't care what kind of database is used or format data is stored.
+
+2. GraphQL server that is a thin layer in front of a number of third party or legacy systems and integrates them through a single GraphQL API
+![](https://i.imgur.com/168FvP4.png)
+> GraphQL allows you to hide the complexity of existing systems, such as microservices, legacy infrastructures or third-party APIs behind a single GraphQL interface.
+* Basically it can act as a middle man for new technologies to talk to old technologies, get the data from them and package it for the new technologies.
+* Here GraphQL doesn't care about the data source.
+
+3/ A hybrid approach of a connected database and third party or legacy systems that can all be accessed through the same GraphQL API
+![](https://i.imgur.com/oOVYriG.png)
+> Both approaches can also be combined and the GraphQL server can fetch data from a single database as well as from an existing system - allowing for complete flexibility and pushing all data management complexity to the server.
+* Possible to have its own connected database and grab data from other legacy or third party databases
+
+#### Resolver Function
+* In a GraphQL server implementation each field in a payload actually corresponds to one function called a _**resolver**_, whose sole purpose is to fetch data for its field.
+* When server receives a query it will call all functions that correspond to the payload fields.
+* Once all resolvers return the server will package data up into the format specified by the query and send it back to the client.
+![](https://i.imgur.com/cP2i8Da.png)
+> GraphQL allows you to hide the complexity of existing systems, such as microservices, legacy infrastructures or third-party APIs behind a single GraphQL interface.
+
+#### GraphQL Client Libraries
+>  Complexity is pushed to the server-side where powerful machines can take care of the heavy computation work. The client doesn’t have to know where the data that it fetches is actually coming from and can use a single, coherent and flexible API.
+
+
