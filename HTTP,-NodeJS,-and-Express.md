@@ -17,3 +17,6 @@ uhhhh... when reading this each ^ refers to the level of parent bullet its refer
 * Express is built off of HTTP Module
 * ^ app = express() returns a function (I think...)
 * ^^ app.listen() both creates an http.Server object and has it listen to a connection
+
+
+HTTP what is the difference between Get/Post/Put/Delete
