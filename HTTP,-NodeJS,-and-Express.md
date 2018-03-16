@@ -21,3 +21,4 @@ uhhhh... when reading this each ^ refers to the level of parent bullet its refer
 
 HTTP what is the difference between Get/Post/Put/Delete
 https://softwareengineering.stackexchange.com/questions/188860/why-shouldnt-a-get-request-change-data-on-the-server
+... study HTTP Procotol, request body and response what not
