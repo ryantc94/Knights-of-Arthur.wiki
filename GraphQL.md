@@ -104,7 +104,7 @@ subscription {
     age
   }
 }
-
+```
 #### Making a Schema (To tie it all together)
 * The _**schema**_ in GraphQL specifies the capabilities of the API and defines how clients can request the data, often seen as a contract between the server and client.
 * Generally a schema is in GraphQL is just a collection of types.
