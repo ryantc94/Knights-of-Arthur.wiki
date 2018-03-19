@@ -186,9 +186,27 @@ http://graphql.org/code/
 ## Server
 https://dev-blog.apollodata.com/graphql-explained-5844742f195e
 * GraphQL does not specify a way to describe schemas or getting information for them, but does specify an algorithm for transforming them into data. 
-* Algorithm: Query should be traverses field by field and execute resolvers on each field, (BFS).
-* 
+* Algorithm: Query traverses field by field and execute resolvers on each field, (BFS on type).
+
+#### Batched Resolving
+(Not really sure...)
+* https://www.howtographql.com/advanced/1-server/
+* https://github.com/facebook/dataloader
 
 ## Tooling + Ecosystem
-
+#### Introspection
+* GraphQL allows the Client to ask the Server about its schema, called _**Introspection**_
+* ^ This can be accessed by querying the the '__schema' metafield which is always available on a root type.
+* One of the most useful tools you will need as you build and use GraphQL APIs uses introspection heavily. It is called GraphiQL. (http://graphql.org/swapi-graphql/)
+ 
 ## Security
+* How do we mitigate risks of a crashing GraphQL Server from very large queries from either legit or malicious clients? A couple of ways...
+
+#### Time Outs
+* ...
+
+## Common Questions
+* ...
+
+***
+# React + Apollo Tutorial
