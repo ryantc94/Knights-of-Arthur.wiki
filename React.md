@@ -42,6 +42,27 @@ https://medium.com/@ericchurchill/the-react-source-code-a-beginners-walkthrough-
 * Class components should always call the base constructor with props... (WHY?)
 * Class components must have a render.
 
+### React Events
+http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
+* Event handler bind explained
+```javascript
+class X extends React.Component {
+   constructor(props) {
+       super(props)
+       this.state = {y: 'not done'}
+       this.handleChange = this.handleChange.bind(this)
+   }
+   handleChange(e) {
+       this.setState({y: 'done'})
+   }
+   render() {
+       return <div onChange={this.handleChange}> hi </div>
+   }
+}
+
+// Class is ES6 syntatic sugar for prototype inheritance. Because React calls 
+```
+
 ### Higher Order Components Pattern (needs more review...)
 https://reactjs.org/docs/higher-order-components.html
 
