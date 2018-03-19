@@ -49,7 +49,24 @@ http://speakingjs.com/es5/ch17.html#prototype_relationship
 3. Internal Properties
 
 #### Object Literals
-* 
+* Allows you to create direct instances of Object.
+* 'Dot Operator' allows you to get and set properties from objects as well as call methods.
+
+```javascript
+const obj = {
+   x: "x",
+   func: function(){}
+}
+
+obj.x //get
+obj.func() //method
+obj.y = 1 //sets y and if y doesn't exists adds y
+delete obj.y //removes y from obj, it returns false if cannot be done and true if can
+```
+* 'Bracket Operator' allows you to get access properties via expressions and keys that are not identifiers.
+
+* In terms of Methods, 'this' always refers to the object calling the method.
+
 
 * es6 object shorthand instantiating... (functional components)
 
@@ -59,6 +76,7 @@ http://speakingjs.com/es5/ch17.html#prototype_relationship
 
 ### ES6 Classes JS (this is built of Prototyping the Objects and Inheritance section)
 https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4
+https://medium.freecodecamp.org/elegant-patterns-in-modern-javascript-ice-factory-4161859a0eee
 * Classes are not hoisted
 
 #### 2 ways to define a class
@@ -137,10 +155,12 @@ class Point {
 
 ### 'this' in JS
 * All functions have properties, when a function executes it gets the 'this' property.
-* ^ 'this' property is a variable with the value of the object that invokes the function where 'this' is used
-* ^ 'this' always refers to an object, the object that invokes the function that uses this
+Methods
+* ^ 'this' property is a variable with the value of the object that invokes the method where 'this' is used
+* ^ 'this' always refers to an object, the object that invokes the method that uses this
+Function
 * When code is executed on browser all functions and variables are defined on 'window' object, so when this is used in a global function it refers to window.
-* ^ Note that when we use strict mode, this holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
+* ^ When we use strict mode, this holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
 
 ### bind, apply, and call
 1. **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
