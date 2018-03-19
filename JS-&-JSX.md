@@ -65,7 +65,7 @@ delete obj.y //removes y from obj, it returns false if cannot be done and true i
 ```
 * 'Bracket Operator' allows you to get access properties via expressions and keys that are not identifiers.
 
-#### 'this'
+### 'this'
 * All functions have properties, when a function executes it gets the 'this' property.
 ##### Methods
 * ^ 'this' property is a variable with the value of the object that invokes the method where 'this' is used
