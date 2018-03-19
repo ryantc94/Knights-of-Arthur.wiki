@@ -169,11 +169,21 @@ http://graphql.org/code/
 * With the ideal declarative data fetching approach, a client shouldn’t be doing more than the following two steps:
 1. describe data requirements
 2. display data in UI
-(... it'll still need to fetch right, make requests to the server? ... I don't really understand the above differences come back to this after)
+(... it'll still need to fetch right, make requests to the server? ... I don't really understand the above differences come back to this after) <- (ans: I think basically with GraphQL you should like a client library manage this stuff, its abstracted away)
 
 ## Clients
+* Apollo Client
+* Relay (Facebook)
+* GraphQL steps up the abstraction ladder and abstracts away the need for low-level networking.
+* With GraphQL you just need to define the query and let the client library implementation deal with response and request.
+* We will need to update UI with response and there different ways for different libraries. (Look into it)
+* You will want to maintain a cache of data previously fetched from server, and a local cache will greatly improve efficiency with data fetches and user experience. (https://dev-blog.apollodata.com/the-concepts-of-graphql-bc68bd819be3)
+* ^ **Normalizing** the data means that the (potentially nested) query result gets flattened and the store will only contain individual records that can be referenced with a globally unique ID. 
+* Schema Validation helps debug a lot better.
+* Colocation is big perk of GraphQL: the tight coupling of views and their data dependencies greatly improves the developer experience. The mental overhead of thinking about how the right data ends up in the right parts of the UI is eliminated.
 
 ## Server
+
 
 ## Tooling + Ecosystem
 
