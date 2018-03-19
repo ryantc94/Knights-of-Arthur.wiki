@@ -40,6 +40,7 @@ https://medium.com/@ericchurchill/the-react-source-code-a-beginners-walkthrough-
 ### React Components
 * Functional components take props through parameter ... why doesnt class need to??? has to do with extending React.Component probably
 * Class components should always call the base constructor with props... (WHY?)
+* Class components must have a render.
 
 ### Higher Order Components Pattern (needs more review...)
 https://reactjs.org/docs/higher-order-components.html
