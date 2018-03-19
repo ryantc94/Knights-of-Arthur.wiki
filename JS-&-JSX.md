@@ -65,8 +65,59 @@ delete obj.y //removes y from obj, it returns false if cannot be done and true i
 ```
 * 'Bracket Operator' allows you to get access properties via expressions and keys that are not identifiers.
 
+#### 'this'
+* All functions have properties, when a function executes it gets the 'this' property.
+Methods
+* ^ 'this' property is a variable with the value of the object that invokes the method where 'this' is used
+* ^ 'this' always refers to an object, the object that invokes the method that uses this
+Function
+* When code is executed on browser all functions and variables are defined on 'window' object, so when this is used in a global function it refers to window.
+* ^ When we use strict mode, this holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
 * In terms of Methods, 'this' always refers to the object calling the method.
+* Functions are object so they also have methods...
+1. **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
+2. **Call**: calls a function with a given 'this' property and arguments.
+3. **Apply**: calls a function with a given 'this' property and argument as an array.
+* why is using an arrow function make it so we don't need to bind methods in the constructor in order to use as event handlers (react question)?
+* ... theres more info on this 
 
+#### Inheritance (Prototype Based)
+* Every object can have another object as its prototype, and inherits all its prototype's properties.
+* An object can specify its prototype by the internal [[Prototype]] property, however this is not something we can touch. Instead you can use Object.create(prototype, object). Another way is to use __proto__, however this is not supported in ECMA5.
+* When you access a property on an object, it'll first look for it in the object and if not found will climb the prototype ladder all the way up to but not including null (Object.prototype -> null). However, Setting & Deleting don't climb it affects only its own properties.
+* A method is _**overridden**_ in the chain if an earlier object has the method.
+* Object.getPrototypeOf(obj)
+
+* Listing keys:
+```javascript
+// 1. All Properties
+for («variable» in «object»)
+    «statement»
+
+// 2. Own Properties
+Object.getOwnPropertyNames(obj)
+
+// 3. Own Properties
+Object.keys(obj)
+
+// 4. Checks if property exists
+propKey in obj
+
+// 5. Checks if property exists
+Object.prototype.hasOwnProperty(propKey)
+```
+
+#### Accessors
+```javascript
+var obj = {
+    get foo() {
+        return 'getter';
+    },
+    set foo(value) {
+        console.log('setter: '+value);
+    }
+};
+```
 
 * es6 object shorthand instantiating... (functional components)
 
@@ -152,21 +203,6 @@ class Point {
 #### Private Data in Classes
 
 * To Be Continued...  
-
-### 'this' in JS
-* All functions have properties, when a function executes it gets the 'this' property.
-Methods
-* ^ 'this' property is a variable with the value of the object that invokes the method where 'this' is used
-* ^ 'this' always refers to an object, the object that invokes the method that uses this
-Function
-* When code is executed on browser all functions and variables are defined on 'window' object, so when this is used in a global function it refers to window.
-* ^ When we use strict mode, this holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
-
-### bind, apply, and call
-1. **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
-2. **Call**: calls a function with a given 'this' property and arguments.
-3. **Apply**: calls a function with a given 'this' property and argument as an array.
-* why is using an arrow function make it so we don't need to bind methods in the constructor in order to use as event handlers (react question)?
 
 ### map, reduce, filter (Array Methods)
 1. **Map**: returns a new array with the results of applying a callback to each element in original array 
