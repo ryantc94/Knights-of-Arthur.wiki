@@ -1,5 +1,6 @@
 # Facebook's GraphQL
 http://facebook.github.io/graphql/October2016/
+https://www.howtographql.com/
 
 * My understanding: so if when you're making changes to a website and you need new data you need to change the REST Api to return a different form of data, GraphQL disconnects this need by asking for specific data instead having the REST api do this for you.
 
@@ -183,7 +184,10 @@ http://graphql.org/code/
 * Colocation is big perk of GraphQL: the tight coupling of views and their data dependencies greatly improves the developer experience. The mental overhead of thinking about how the right data ends up in the right parts of the UI is eliminated.
 
 ## Server
-
+https://dev-blog.apollodata.com/graphql-explained-5844742f195e
+* GraphQL does not specify a way to describe schemas or getting information for them, but does specify an algorithm for transforming them into data. 
+* Algorithm: Query should be traverses field by field and execute resolvers on each field, (BFS).
+* 
 
 ## Tooling + Ecosystem
 
