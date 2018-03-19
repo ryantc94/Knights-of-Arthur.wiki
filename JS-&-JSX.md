@@ -121,6 +121,9 @@ var obj = {
 
 * es6 object shorthand instantiating... (functional components)
 
+#### Constructors
+http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
+* Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have this context pointing to empty object and and will return this by default.
 
 ### ES6 Arrow Functions
 * 
@@ -181,7 +184,7 @@ class Point {
 ```
 
 #### Methods within Constructors
-* 
+*
 
 #### Subclassing
 * 'extends' keyword lets you create a subclass of an existing constructor
