@@ -200,6 +200,7 @@ https://dev-blog.apollodata.com/graphql-explained-5844742f195e
 * One of the most useful tools you will need as you build and use GraphQL APIs uses introspection heavily. It is called GraphiQL. (http://graphql.org/swapi-graphql/)
  
 ## Security
+https://www.howtographql.com/advanced/4-security/
 * How do we mitigate risks of a crashing GraphQL Server from very large queries from either legit or malicious clients? A couple of ways...
 
 #### Time Outs
@@ -209,5 +210,22 @@ https://dev-blog.apollodata.com/graphql-explained-5844742f195e
 * ...
 
 ***
-# React + Apollo Tutorial
+# GraphQL JS Tutorial
+https://www.howtographql.com/graphql-js/0-introduction/
 
+*** 
+# React + Apollo Tutorial
+https://www.howtographql.com/react-apollo/1-getting-started/
+
+Front End: React + Apollo 2.0 
+Back End: graphql-yoga (GraphQL server) + Prisma (GraphQL Api Layer)
+
+* This introduction will use Apollo as GraphQL client library to side-step the need to implement caching and networking by ourselves.
+
+## Extra Information
+https://dev-blog.apollodata.com/graphql-explained-5844742f195e
+https://blog.risingstack.com/graphql-overview-getting-started-with-graphql-and-nodejs/
+https://github.com/graphql/graphql-js
+https://medium.com/@gethylgeorge/setting-up-a-simple-graphql-server-with-node-express-and-mongoose-ff8a1071af53
+https://dev-blog.apollodata.com/tutorial-building-a-graphql-server-cddaa023c035
+ 
