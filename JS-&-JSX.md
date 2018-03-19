@@ -58,6 +58,7 @@ http://speakingjs.com/es5/ch17.html#prototype_relationship
 * 
 
 ### ES6 Classes JS (this is built of Prototyping the Objects and Inheritance section)
+https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4
 * Classes are not hoisted
 
 #### 2 ways to define a class
