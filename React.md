@@ -1,3 +1,4 @@
+https://engineering.hexacta.com/didact-learning-how-react-works-by-building-it-from-scratch-51007984e5c5
 ## React Development
 
 * Remember React is a JavaScript library, on the low-level I think its just creating the DOM by adding to the document.() ...
