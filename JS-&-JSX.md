@@ -67,14 +67,15 @@ delete obj.y //removes y from obj, it returns false if cannot be done and true i
 
 #### 'this'
 * All functions have properties, when a function executes it gets the 'this' property.
-Methods
+##### Methods
 * ^ 'this' property is a variable with the value of the object that invokes the method where 'this' is used
 * ^ 'this' always refers to an object, the object that invokes the method that uses this
-Function
+##### Function
 * When code is executed on browser all functions and variables are defined on 'window' object, so when this is used in a global function it refers to window.
 * ^ When we use strict mode, this holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
 * In terms of Methods, 'this' always refers to the object calling the method.
-* Functions are object so they also have methods...
+* When methods are called without the dot operator, as function calls the 'this' context becomes global as it does when its a function.
+* Functions are object so they also have methods... as the following
 1. **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
 2. **Call**: calls a function with a given 'this' property and arguments.
 3. **Apply**: calls a function with a given 'this' property and argument as an array.
