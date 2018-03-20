@@ -316,6 +316,8 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 * ^If no initial value is supplied, the first element in the array will be used^
 3. **Filter**: returns a new array with the elements in the original array that pass the callback
 
+### JS Event Loop
+
 ### Callback Functions + Async
 * While the execution of JavaScript is blocking (is single-threaded), I/O operations are not.
 * Callbacks are asynchronous, look at setTimeout inside functions as an example, callbacks will wait to be fired until a response is received.
