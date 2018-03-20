@@ -2,7 +2,7 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 
 # JavaScript
 
-### JS Expression vs. Statement
+## JS Expression vs. Statement
 * JS Expressions: Expressions produce values. They are function arguments, the right side of an assignment, etc
 ```javascript
 3 * 7
@@ -12,15 +12,13 @@ https://www.smashingmagazine.com/2014/01/understanding-javascript-function-proto
 var foo;
 ```
 
-### Functions
-* All functions are objects, instances of Function and get their methods from Function.Prototype
-* ^call, apply, bind
-> var f3 = function myName() {};
-  f3.name
-'myName'
-... you can do this but I don't see how its useful
+## Functions
+[JS Functions](http://speakingjs.com/es5/ch01.html#_functions)
+[Arrow Functions](http://speakingjs.com/es5/ch01.html#_functions)
 
-* Defining Function
+* All functions are objects, instances of Function and get their methods from Function.Prototype
+
+### Defining Function
 1. Function expression: i.e var x = function() {}
 * ^ when not given a name it is referred to as Anonymous Functions, vs when it is given a name and used for recursion.
 2. Function declaration: i.e function x() {}
@@ -38,7 +36,11 @@ var foo;
 
 * You can simulate Named Parameters by using an object literal {}
 
-### Objects and Inheritance
+### ES6 Arrow Functions
+* 
+
+
+## Objects and Inheritance
 http://speakingjs.com/es5/ch17.html#prototype_relationship
 
 * A key/value entry in an object is referred to as a _**property**_, where the key can only be a string but the value can be anything.
@@ -48,7 +50,7 @@ http://speakingjs.com/es5/ch17.html#prototype_relationship
 2. Accessors: accessors allow you to compute the values of properties i.e Getter Setter
 3. Internal Properties
 
-#### Object Literals
+### Object Literals
 * Allows you to create direct instances of Object.
 * 'Dot Operator' allows you to get and set properties from objects as well as call methods.
 
@@ -224,10 +226,7 @@ value instanceof Constr
 
 * es6 object shorthand instantiating... (functional components)
 
-### ES6 Arrow Functions
-* 
-
-### ES6 Classes JS (this is built of Prototyping the Objects and Inheritance section)
+## ES6 Classes JS (this is built of Prototyping the Objects and Inheritance section)
 https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4
 https://medium.freecodecamp.org/elegant-patterns-in-modern-javascript-ice-factory-4161859a0eee
 * Classes are not hoisted
@@ -316,9 +315,9 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 * ^If no initial value is supplied, the first element in the array will be used^
 3. **Filter**: returns a new array with the elements in the original array that pass the callback
 
-### JS Event Loop
+## JS Event Loop
 
-### Callback Functions + Async
+## Callback Functions + Async
 * While the execution of JavaScript is blocking (is single-threaded), I/O operations are not.
 * Callbacks are asynchronous, look at setTimeout inside functions as an example, callbacks will wait to be fired until a response is received.
 * ^ Node, for example, is built entirely on an asynchronous concept and uses callbacks extensively.
@@ -327,6 +326,6 @@ https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
 
 
-### Promises
+## Promises
 
-### Async Await
+## Async Await
