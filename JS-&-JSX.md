@@ -83,7 +83,7 @@ delete obj.y //removes y from obj, it returns false if cannot be done and true i
 * ... theres more info on this 
 
 #### Inheritance (Prototype Based)
-* Every object can have another object as its prototype, and inherits all its prototype's properties.
+* Every object can have another object as its prototype, and inherits all its prototype's properties (inherits them from the X.prototype property)
 * An object can specify its prototype by the internal [[Prototype]] property, however this is not something we can touch.
 * Instead you can use Object.create(prototype, object).
 ```javascript
@@ -104,6 +104,7 @@ jane.name = 'Jane';
 * When you access a property on an object, it'll first look for it in the object and if not found will climb the prototype ladder all the way up to but not including null (Object.prototype -> null). However, Setting & Deleting don't climb it affects only its own properties.
 * A method is _**overridden**_ in the chain if an earlier object has the method.
 * Object.getPrototypeOf(obj)
+* Object.isPrototypeOf(obj)
 
 * Listing keys:
 ```javascript
@@ -198,17 +199,29 @@ Object.freeze(obj) //all properties are ready only and sealed
 * Protection is shallow since properties with mutable object can still be changed as well as the objects prototype.
 
 ### Constructors - Factories for Instances
+* http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
+> Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have this context pointing to empty object and and will return this by default.
 * Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator.
 > 
 1. Data is instance-specific and stored in the own properties of the instance objects.
 2. Behavior is shared by all instances—they have a common prototype object with methods.
-* 
+* 'new' operator create a new object with the proptype of the Object and sets up data (...)
+* For example:
+![](http://speakingjs.com/es5/images/spjs_2103.png)
+* instanceOf 
+
+* **Terminology of Prototype**
+1. Prototype Definition 1 (prototype relationship): An object can be the prototype of another object
+2. Prototype Definition 2 (prototype property): Each constructor C has a prototype property that refers to an object. That object becomes the prototype of all instances of C.
+* Because of ambiguity Prototype Definition 2 can be also called instance prototype.
+
+* By default constructor C will have prototype of C.prototype which will in turn have constructor of C.
+
 
 * es6 object shorthand instantiating... (functional components)
 
 #### Constructors
-http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
-* Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have this context pointing to empty object and and will return this by default.
+
 
 ### ES6 Arrow Functions
 * 
