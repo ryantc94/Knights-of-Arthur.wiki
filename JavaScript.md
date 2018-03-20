@@ -1,6 +1,6 @@
 https://www.smashingmagazine.com/2014/01/understanding-javascript-function-prototype-bind/
 
-## JavaScript
+# JavaScript
 
 ### JS Expression vs. Statement
 * JS Expressions: Expressions produce values. They are function arguments, the right side of an assignment, etc
