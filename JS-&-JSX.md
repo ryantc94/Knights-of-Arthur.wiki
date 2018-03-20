@@ -138,9 +138,9 @@ var obj = {
 #### Property Attribute and Property Descriptor
 * A properties state (data and metadata) are stored in its _**attribute**_.
 * Attribute keys are usually written within [[]].
-* Attributes specific to properties are [[Value]] <- default undefined its data & [[Writable]] <- default false is it modifiable.
+* Attributes specific to properties are [[Value]] <- default undefined its data & [[Writable]] <- default false (is it modifiable).
 * Accessors [[Set]] <- default undefined [[Get]] <- default undefined
-* All properties have attributes [[Enumerable]] <- default false & [[Configurable]] <- default false
+* All properties have attributes [[Enumerable]] <- default false & [[Configurable]] <- default false (controls the writability of a property’s metadata)
 * _**Property Descriptors**_ is a way to work with attributes, and are used for 2 kinds of operations
 1. Getting Descriptors: all attributes of a property are returned as decriptors
 2. Defining a Property: _**Object.defineProperty()**_
@@ -181,6 +181,28 @@ Object.keys() (Listing Own Property Keys)
 JSON.stringify() (JSON.stringify(value, replacer?, space?))
 
 #### Protecting an Object
+1. Preventing Extensions: 
+```javascript
+Object.preventExtensions(obj) //prevents object from being added to but properties can still be deleted
+Object.isExtensible(obj) //checks
+```
+2. Sealing: 
+```javascript
+Object.seal(obj) // prevents extensions and unconfigurable (attributes can't be changed)
+Object.isSealed(obj) //checks
+```
+3. Freezing:
+```javascript
+Object.freeze(obj) //all properties are ready only and sealed
+```
+* Protection is shallow since properties with mutable object can still be changed as well as the objects prototype.
+
+### Constructors - Factories for Instances
+* Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator.
+> 
+1. Data is instance-specific and stored in the own properties of the instance objects.
+2. Behavior is shared by all instances—they have a common prototype object with methods.
+* 
 
 * es6 object shorthand instantiating... (functional components)
 
