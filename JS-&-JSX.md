@@ -84,7 +84,23 @@ delete obj.y //removes y from obj, it returns false if cannot be done and true i
 
 #### Inheritance (Prototype Based)
 * Every object can have another object as its prototype, and inherits all its prototype's properties.
-* An object can specify its prototype by the internal [[Prototype]] property, however this is not something we can touch. Instead you can use Object.create(prototype, object). Another way is to use __proto__, however this is not supported in ECMA5.
+* An object can specify its prototype by the internal [[Prototype]] property, however this is not something we can touch.
+* Instead you can use Object.create(prototype, object).
+```javascript
+var PersonProto = {
+    describe: function () {
+        return 'Person named '+this.name;
+    }
+};
+var jane = Object.create(PersonProto, {
+    name: { value: 'Jane', writable: true }
+});
+
+//Or you can do ...
+var jane = Object.create(PersonProto);
+jane.name = 'Jane';
+```
+* Another way is to use __proto__, however this is not supported in ECMA5.
 * When you access a property on an object, it'll first look for it in the object and if not found will climb the prototype ladder all the way up to but not including null (Object.prototype -> null). However, Setting & Deleting don't climb it affects only its own properties.
 * A method is _**overridden**_ in the chain if an earlier object has the method.
 * Object.getPrototypeOf(obj)
@@ -98,7 +114,7 @@ for («variable» in «object»)
 // 2. Own Properties
 Object.getOwnPropertyNames(obj)
 
-// 3. Own Properties
+// 3. Own Properties & Enumerable
 Object.keys(obj)
 
 // 4. Checks if property exists
@@ -119,6 +135,39 @@ var obj = {
     }
 };
 ```
+#### Property Attribute and Property Descriptor
+* A properties state (data and metadata) are stored in its _**attribute**_.
+* Attribute keys are usually written within [[]].
+* Attributes specific to properties are [[Value]] <- default undefined its data & [[Writable]] <- default false is it modifiable.
+* Accessors [[Set]] <- default undefined [[Get]] <- default undefined
+* All properties have attributes [[Enumerable]] <- default false & [[Configurable]] <- default false
+* _**Property Descriptors**_ is a way to work with attributes, and are used for 2 kinds of operations
+1. Getting Descriptors: all attributes of a property are returned as decriptors
+2. Defining a Property: _**Object.defineProperty()**_
+```javascript
+// Uses default values
+var obj = {};
+Object.defineProperty(obj, 'foo', { configurable: true });
+Object.getOwnPropertyDescriptor(obj, 'foo')
+{ value: undefined,
+  writable: false,
+  enumerable: false,
+  configurable: true 
+
+// Doesn't change attributes that are not specified
+Object.defineProperty(obj, 'foo', { writable: true });
+Object.getOwnPropertyDescriptor(obj, 'foo')
+{ value: undefined,
+  writable: true,
+  enumerable: false,
+  configurable: true }
+
+// Object.getOwnPropertyDescriptor(obj, propKey)
+// Object.defineProperty(obj, propKey, propDesc)
+// Object.defineProperties(obj, propDescObj) <- The batch version of Object.defineProperty()
+// Object.create(proto, propDescObj?)
+```
+
 
 * es6 object shorthand instantiating... (functional components)
 
