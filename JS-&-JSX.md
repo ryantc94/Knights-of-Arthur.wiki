@@ -167,7 +167,20 @@ Object.getOwnPropertyDescriptor(obj, 'foo')
 // Object.defineProperties(obj, propDescObj) <- The batch version of Object.defineProperty()
 // Object.create(proto, propDescObj?)
 ```
+* To copy an object it must:
+1. The copy must have the same prototype (see Layer 2: The Prototype Relationship Between Objects) as the original.
+2. The copy must have the same properties, with the same attributes as the original.
 
+* Defining vs Assigning (=):
+> Defining a property means creating a new own property or updating the attributes of an existing own property. In both cases, the prototype chain is completely ignored.
+Assigning to a property prop means changing an existing property. If the property is not-writable then assigning won't work and will throw error in strict mode.
+* Enumerability
+> The only operations affected by enumerability are:
+The for-in loop
+Object.keys() (Listing Own Property Keys)
+JSON.stringify() (JSON.stringify(value, replacer?, space?))
+
+#### Protecting an Object
 
 * es6 object shorthand instantiating... (functional components)
 
