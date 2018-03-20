@@ -84,6 +84,7 @@ delete obj.y //removes y from obj, it returns false if cannot be done and true i
 
 #### Inheritance (Prototype Based)
 * Every object can have another object as its prototype, and inherits all its prototype's properties (inherits them from the X.prototype property)
+![](http://speakingjs.com/es5/images/spjs_2101.png)
 * An object can specify its prototype by the internal [[Prototype]] property, however this is not something we can touch.
 * Instead you can use Object.create(prototype, object).
 ```javascript
@@ -101,7 +102,7 @@ var jane = Object.create(PersonProto);
 jane.name = 'Jane';
 ```
 * Another way is to use __proto__, however this is not supported in ECMA5.
-* When you access a property on an object, it'll first look for it in the object and if not found will climb the prototype ladder all the way up to but not including null (Object.prototype -> null). However, Setting & Deleting don't climb it affects only its own properties.
+* When you access a property on an object, it'll first look for it in the object and if not found will climb the prototype ladder all the way up to Object.prototype. However, Setting & Deleting don't climb it affects only its own properties.
 * A method is _**overridden**_ in the chain if an earlier object has the method.
 * Object.getPrototypeOf(obj)
 * Object.isPrototypeOf(obj)
@@ -208,7 +209,6 @@ Object.freeze(obj) //all properties are ready only and sealed
 * 'new' operator create a new object with the proptype of the Object and sets up data (...)
 * For example:
 ![](http://speakingjs.com/es5/images/spjs_2103.png)
-* instanceOf 
 
 * **Terminology of Prototype**
 1. Prototype Definition 1 (prototype relationship): An object can be the prototype of another object
@@ -216,12 +216,13 @@ Object.freeze(obj) //all properties are ready only and sealed
 * Because of ambiguity Prototype Definition 2 can be also called instance prototype.
 
 * By default constructor C will have prototype of C.prototype which will in turn have constructor of C.
-
+* instanceOf: determines whether value has been created by the constructor Constr or a subconstructor.
+```javascript
+value instanceof Constr
+```
+* null's prototype if not Object.prototype
 
 * es6 object shorthand instantiating... (functional components)
-
-#### Constructors
-
 
 ### ES6 Arrow Functions
 * 
