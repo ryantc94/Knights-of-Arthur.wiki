@@ -28,6 +28,8 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
 6. Symbol <- ??? new es6 type
 7. Object
 
+###
+
 # Arrays
 ### map, reduce, filter (Array Methods)
 1. **Map**: returns a new array with the results of applying a callback to each element in original array 
@@ -450,6 +452,7 @@ Reference: [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event
 https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
 https://www.pluralsight.com/guides/front-end-javascript/introduction-to-asynchronous-javascript
+https://www.youtube.com/watch?v=8aGhZQkoFbQ
 
 ### Promises
 
