@@ -3,6 +3,7 @@
 [Arrays](#arrays)  
 [Functions](#functions)  
 [Objects and Inheritance](#objects-and-inheritance)
+[Async JavaScript](#async-javascript)
 
 # Basics
 ### JS Expression vs. Statement
@@ -351,7 +352,9 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 
 ## JS Event Loop
 
-## Callback Functions + Async
+## Async JavaScript
+
+### Callback Functions + Async
 * While the execution of JavaScript is blocking (is single-threaded), I/O operations are not.
 * Callbacks are asynchronous, look at setTimeout inside functions as an example, callbacks will wait to be fired until a response is received.
 * ^ Node, for example, is built entirely on an asynchronous concept and uses callbacks extensively.
@@ -359,7 +362,6 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
 
+### Promises
 
-## Promises
-
-## Async Await
+### Async Await
