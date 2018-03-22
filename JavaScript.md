@@ -14,9 +14,7 @@
   var foo;
   ```
 
-# [Functions](http://speakingjs.com/es5/ch15.html)
-[JS Functions](http://speakingjs.com/es5/ch01.html#_functions)  
-[Arrow Functions](http://speakingjs.com/es5/ch01.html#_functions)  
+# Functions [SpeakingJS](http://speakingjs.com/es5/ch15.html)
 
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 
