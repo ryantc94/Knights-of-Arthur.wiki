@@ -426,8 +426,18 @@ https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d
 https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e627dcd0aa
 
 ## JS Event Loop
+### Runtime Concepts
+**Call Stack** (LIFO): function calls form a stack of frames.
+**Heap**: Objects are allocated in a heap which is just a name to denote a large mostly unstructured region of memory
+**Event Queue** (FIFO): JS runtime uses a message (i.e functions) queue (a list of messages to be processed). Each message has a function that gets called for the message to be handled.
 
-### JS Event Stuff 
+### Event Loop
+* The Event Loop constantly checks if the Call Stack is empty, and when it is empty it'll pull from the Event Queue and moves them to the Call Stack.
+* Each message is processed before the next one can run, whenever a function runs, it cannot be pre-empted and will run entirely before any other code runs (and can modify data the function manipulates). 
+* In web browsers, messages are added anytime an event occurs and there is an event listener attached to it.
+
+Reference: [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
+[(Other)](https://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/)
 
 ## Async JavaScript
 
@@ -435,6 +445,7 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 * While the execution of JavaScript is blocking (is single-threaded), I/O operations are not.
 * Callbacks are asynchronous, look at setTimeout inside functions as an example, callbacks will wait to be fired until a response is received.
 * ^ Node, for example, is built entirely on an asynchronous concept and uses callbacks extensively.
+* Certain functions add to the event queue
 
 https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
@@ -442,3 +453,6 @@ https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks
 ### Promises
 
 ### Async Await
+
+## Memory Management
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management
