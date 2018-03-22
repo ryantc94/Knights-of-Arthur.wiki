@@ -93,19 +93,18 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
 Reference: [(SpeakingJS)](http://speakingjs.com/es5/ch15.html)
 
 # Objects and Inheritance
-http://speakingjs.com/es5/ch17.html#prototype_relationship
 
-* A key/value entry in an object is referred to as a _**property**_, where the key can only be a string but the value can be anything.
+* A key/value entry in an object is referred to as a **property**, where the key can only be a string but the value can be anything.
 
-3 types of Property
+### Types of Property
 1. Properties: mapping from string to value.
 2. Accessors: accessors allow you to compute the values of properties i.e Getter Setter
 3. Internal Properties
 
 ### Object Literals
-* Allows you to create direct instances of Object.
-* 'Dot Operator' allows you to get and set properties from objects as well as call methods.
-
+* Object literals allow you to create direct instances of Object.prototype
+* 'Dot Operator' allows you to get and set properties from objects as well as call methods
+* 'Bracket Operator' allows you to get access properties via expressions and keys that are not identifiers.
 ```javascript
 const obj = {
    x: "x",
@@ -116,11 +115,9 @@ obj.x //get
 obj.func() //method
 obj.y = 1 //sets y and if y doesn't exists adds y
 delete obj.y //removes y from obj, it returns false if cannot be done and true if can
+obj.['js'+'expression'] = 'jsExpression'
 ```
-* 'Bracket Operator' allows you to get access properties via expressions and keys that are not identifiers.
-
 ### 'this'
-https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/28016676#28016676
 * All functions have properties, when a function executes it gets the 'this' property.
 ##### Methods
 * ^ 'this' property is a variable with the value of the object that invokes the method where 'this' is used
@@ -136,6 +133,7 @@ https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/2
 3. **Apply**: calls a function with a given 'this' property and argument as an array.
 * why is using an arrow function make it so we don't need to bind methods in the constructor in order to use as event handlers (react question)?
 * ... theres more info on this 
+Reference: [(StackOverflow)](https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/28016676#28016676)
 
 #### Inheritance (Prototype Based)
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
@@ -281,6 +279,8 @@ value instanceof Constr
 * null's prototype if not Object.prototype
 
 * es6 object shorthand instantiating... (functional components)
+
+Reference: [(SpeakingJS)](http://speakingjs.com/es5/ch17.html#prototype_relationship)
 
 ## ES6 Classes JS
 https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4
