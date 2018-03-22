@@ -1,8 +1,8 @@
 # JavaScript
 
 ##### Table Of Contents
-[Basics](#basics)
-[Functions](#functions)
+[Basics](#basics)  
+[Functions](#functions)  
 [Objects and Inheritance](#objects and inheritance)
 ***
 # Basics
