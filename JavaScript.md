@@ -2,7 +2,7 @@
 [Basics](#basics)  
 [Arrays](#arrays)  
 [Functions](#functions)  
-[Scope, Environment, and Closure](#scope,-environment,-and-closure)  
+[Scope, Environment, and Closure](#scope-environment-and-closure)  
 [Objects and Inheritance](#objects-and-inheritance)  
 [ES6 Classes JS](#es6-classes-js)  
 [Composition over Inheritance](#composition-over-inheritance)  
