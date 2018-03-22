@@ -90,7 +90,19 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
 * es6 object shorthand instantiating... (functional components)
 
 ### ES6 Arrow Functions
-* why is using an arrow function make it so we don't need to bind methods in the constructor in order to use as event handlers (react question)?
+* ES6 arrow function is short hand for writing a function expression. 
+* ES6 arrow functions do not have an 'arguments object'.
+* ES6 'this' context refers the value of 'this' where it is defined.
+```javascript
+// 1 
+(p1, p2, p3, ...) => { statements }
+// 2 (single expression)
+(p1, p2, p3, ...) => statement
+// 3 (single parameter)
+param => { statements }
+// 4 (no parameter)
+() => { statements }
+```
 
 Reference: [(SpeakingJS)](http://speakingjs.com/es5/ch15.html)
 
@@ -140,7 +152,6 @@ obj.['js'+'expression'] = 'jsExpression'
 Reference: [(StackOverflow)](https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/28016676#28016676)
 
 ### Inheritance (Prototype Based)
-* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
 
 * When it comes to inheritance, JavaScript only has one construct: objects. Each object has a private property which holds a link to another object called its prototype.
 * Every object can have another object as its prototype, and inherits all its prototype's properties (inherits them from the X.prototype property)
@@ -326,6 +337,7 @@ Sub.prototype.methodC = ...;
 ...
 
 Reference: [(SpeakingJS)](http://speakingjs.com/es5/ch17.html#prototype_relationship)
+           [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
 
 ## ES6 Classes JS
 https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4
