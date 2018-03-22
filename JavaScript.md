@@ -120,28 +120,32 @@ obj.['js'+'expression'] = 'jsExpression'
 ### 'this' Key Word
 * All functions have properties, when a function executes it gets the 'this' property.
 #### Scenarios of 'this'
-1. Methods
+1. **Methods**
 * 'this' property is a variable with the value of the object that invokes the method where 'this' is used.
 * 'this' always refers to an object, the object that invokes the method that uses this.
 * When methods are called without the dot operator, as function calls the 'this' context becomes global as it does when its a function.
-2. Function
+2. **Function**
 * When code is executed on browser all functions and variables are defined on 'window' object, so when 'this' is used in a global function it refers to window.
 * When we use strict mode, 'this' holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
-3. Function Methods
-> **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
+3. **Function Methods**
+  ```javascript
+  **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
   **Call**: calls a function with a given 'this' property and arguments.
   **Apply**: calls a function with a given 'this' property and argument as an array.
-4. 'new' Operator: Please review [Constructors](#constructors---factories-for-instances) for more information
+  ```
+4. **'new' Operator**: Please review [Constructors](#constructors---factories-for-instances) for more information
 
 Reference: [(StackOverflow)](https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/28016676#28016676)
 
-#### Inheritance (Prototype Based)
+### Inheritance (Prototype Based)
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
-> When it comes to inheritance, JavaScript only has one construct: objects. Each object has a private property which holds a link to another object called its prototype.
+
+* When it comes to inheritance, JavaScript only has one construct: objects. Each object has a private property which holds a link to another object called its prototype.
 * Every object can have another object as its prototype, and inherits all its prototype's properties (inherits them from the X.prototype property)
 ![](http://speakingjs.com/es5/images/spjs_2101.png)
-* An object can specify its prototype by the internal [[Prototype]] property, however this is not something we can touch.
-* Instead you can use Object.create(prototype, object).
+* An object can specify its prototype by the internal [[Prototype]] property, however this is not something we have access to.
+* Another way is to use __proto__, however this is not supported in ECMA5 and its use is not suggested.
+* Object.create(prototype, object) will create a new object with specified prototype and properties.
 ```javascript
 var PersonProto = {
     describe: function () {
@@ -156,13 +160,13 @@ var jane = Object.create(PersonProto, {
 var jane = Object.create(PersonProto);
 jane.name = 'Jane';
 ```
-* Another way is to use __proto__, however this is not supported in ECMA5.
-* When you access a property on an object, it'll first look for it in the object and if not found will climb the prototype ladder all the way up to Object.prototype. However, Setting & Deleting don't climb it affects only its own properties.
-* A method is _**overridden**_ in the chain if an earlier object has the method.
+#### Inheritance Ladder
+* When you access a property on an object, it'll first look for it in the object and if not found will climb the prototype ladder all the way up to Object.prototype, which has a prototype of null. However, Setting & Deleting don't climb the ladder it affects only its own properties.
+* A method is **Overridden** in the chain if an earlier object has the method.
 * Object.getPrototypeOf(obj)
 * Object.isPrototypeOf(obj)
 
-* Listing keys:
+#### Listing keys:
 ```javascript
 // 1. All Properties
 for («variable» in «object»)
@@ -193,7 +197,7 @@ var obj = {
 };
 ```
 #### Property Attribute and Property Descriptor
-* A properties state (data and metadata) are stored in its _**attribute**_.
+* A properties state (data and metadata) are stored in its **Attribute**.
 * Attribute keys are usually written within [[]].
 * Attributes specific to properties are [[Value]] <- default undefined its data & [[Writable]] <- default false (is it modifiable).
 * Accessors [[Set]] <- default undefined [[Get]] <- default undefined
@@ -210,7 +214,6 @@ Object.getOwnPropertyDescriptor(obj, 'foo')
   writable: false,
   enumerable: false,
   configurable: true 
-
 // Doesn't change attributes that are not specified
 Object.defineProperty(obj, 'foo', { writable: true });
 Object.getOwnPropertyDescriptor(obj, 'foo')
@@ -218,7 +221,6 @@ Object.getOwnPropertyDescriptor(obj, 'foo')
   writable: true,
   enumerable: false,
   configurable: true }
-
 // Object.getOwnPropertyDescriptor(obj, propKey)
 // Object.defineProperty(obj, propKey, propDesc)
 // Object.defineProperties(obj, propDescObj) <- The batch version of Object.defineProperty()
@@ -228,10 +230,11 @@ Object.getOwnPropertyDescriptor(obj, 'foo')
 1. The copy must have the same prototype (see Layer 2: The Prototype Relationship Between Objects) as the original.
 2. The copy must have the same properties, with the same attributes as the original.
 
-* Defining vs Assigning (=):
+#### Defining vs Assigning (=):
 > Defining a property means creating a new own property or updating the attributes of an existing own property. In both cases, the prototype chain is completely ignored.
 Assigning to a property prop means changing an existing property. If the property is not-writable then assigning won't work and will throw error in strict mode.
-* Enumerability
+
+#### Enumerability
 > The only operations affected by enumerability are:
 The for-in loop
 Object.keys() (Listing Own Property Keys)
@@ -255,9 +258,8 @@ Object.freeze(obj) //all properties are ready only and sealed
 * Protection is shallow since properties with mutable object can still be changed as well as the objects prototype.
 
 ### Constructors - Factories for Instances
-* http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
 * It's important to remember that constructors just return objects.
-> Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have **'this'** context pointing to new object (unless the constructor explicitly returns a different object) and and will return **'this'** by default.
+> Functions designed to be used with 'new' syntax are called **Constructors**, a function called with 'new' operator will have **'this'** context pointing to new object (unless the constructor explicitly returns a different object) and and will return **'this'** by default.
 * Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator. 
 > 
 1. Data is instance-specific and stored in the own properties of the instance objects.
@@ -287,7 +289,7 @@ https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78cc
 https://medium.freecodecamp.org/elegant-patterns-in-modern-javascript-ice-factory-4161859a0eee
 * Classes are not hoisted
 
-#### 2 ways to define a class
+### 2 ways to define a class
 1. Class expression: 
 ```javascript
                     //[this name is optional]
@@ -296,7 +298,7 @@ const MyClass = class mine{};```
 ```javascript
 class MyClass {}
 ```
-#### Class Body
+### Class Body
 * Can only contain methods, not data
 * 3 types of methods
 ```javascript
@@ -337,10 +339,7 @@ class Point {
 }
 ```
 
-#### Methods within Constructors
-*
-
-#### Subclassing
+### Subclassing
 * 'extends' keyword lets you create a subclass of an existing constructor
 * Base class: is a class without extends (like a parent class)
 * Derived class: is a class with extends
@@ -357,9 +356,11 @@ class Point {
 
 * In es6 you can now subclass build-in classes, such as Error, Array, ...etc
 
-#### Private Data in Classes
+### Private Data in Classes
 
-* To Be Continued...  
+* To Be Continued...
+
+### Classes Under the Hood
 
 ## Composition over Inheritance
 https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea
