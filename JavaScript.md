@@ -4,7 +4,7 @@
 [Functions](#functions)  
 [Objects and Inheritance](#objects-and-inheritance)  
 [Classes](#classes)  
-[Composition over Inheritance](#composition-over-inheritance)
+[Composition over Inheritance](#composition-over-inheritance)  
 [Async JavaScript](#async-javascript)
 
 # Basics
