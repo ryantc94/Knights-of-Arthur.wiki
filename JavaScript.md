@@ -23,12 +23,11 @@ var foo;
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 
 ## Defining Function
-1. Function expression
+1. Function expression: when not given a name it is referred to as Anonymous Functions, versus when it is given a name and used for recursion.
    ```javascript
+         //[express part]
    var x = function() {}
    ```
-   when not given a name it is referred to as Anonymous Functions, vs when it is given a name and used for 
-   recursion.
 2. Function declaration: i.e function x() {}
    completely Hoisted
 3. Function constructor: i.e new Function('x', 'y', 'return x+y') ... evaluates the strings as a function
