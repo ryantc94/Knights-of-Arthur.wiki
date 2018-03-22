@@ -129,6 +129,8 @@ https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/2
 * ... theres more info on this 
 
 #### Inheritance (Prototype Based)
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
+> When it comes to inheritance, JavaScript only has one construct: objects. Each object has a private property which holds a link to another object called its prototype.
 * Every object can have another object as its prototype, and inherits all its prototype's properties (inherits them from the X.prototype property)
 ![](http://speakingjs.com/es5/images/spjs_2101.png)
 * An object can specify its prototype by the internal [[Prototype]] property, however this is not something we can touch.
@@ -247,6 +249,7 @@ Object.freeze(obj) //all properties are ready only and sealed
 
 ### Constructors - Factories for Instances
 * http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
+* It's important to remember that constructors just return objects.
 > Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have **'this'** context pointing to new object and and will return **'this'** by default.
 * Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator.
 > 
