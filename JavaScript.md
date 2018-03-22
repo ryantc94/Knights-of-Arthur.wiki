@@ -3,7 +3,7 @@
 [Arrays](#arrays)  
 [Functions](#functions)  
 [Objects and Inheritance](#objects-and-inheritance)  
-[Classes](#classes)  
+[ES6 Classes JS](#es6-classes-js)  
 [Composition over Inheritance](#composition-over-inheritance)  
 [Async JavaScript](#async-javascript)
 
@@ -269,7 +269,7 @@ value instanceof Constr
 
 * es6 object shorthand instantiating... (functional components)
 
-## ES6 Classes JS (this is built of Prototyping the Objects and Inheritance section)
+## ES6 Classes JS
 https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4
 https://medium.freecodecamp.org/elegant-patterns-in-modern-javascript-ice-factory-4161859a0eee
 * Classes are not hoisted
