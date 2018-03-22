@@ -131,7 +131,7 @@ obj.['js'+'expression'] = 'jsExpression'
 > **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
   **Call**: calls a function with a given 'this' property and arguments.
   **Apply**: calls a function with a given 'this' property and argument as an array.
-4. 'new' Operator: Please review below for more information...
+4. 'new' Operator: Please review [Constructors](#constructors---factories-for-instances) for more information
 
 Reference: [(StackOverflow)](https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/28016676#28016676)
 
