@@ -111,6 +111,7 @@ delete obj.y //removes y from obj, it returns false if cannot be done and true i
 * 'Bracket Operator' allows you to get access properties via expressions and keys that are not identifiers.
 
 ### 'this'
+https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/28016676#28016676
 * All functions have properties, when a function executes it gets the 'this' property.
 ##### Methods
 * ^ 'this' property is a variable with the value of the object that invokes the method where 'this' is used
@@ -246,7 +247,7 @@ Object.freeze(obj) //all properties are ready only and sealed
 
 ### Constructors - Factories for Instances
 * http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
-> Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have this context pointing to empty object and and will return this by default.
+> Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have **'this'** context pointing to new object and and will return **'this'** by default.
 * Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator.
 > 
 1. Data is instance-specific and stored in the own properties of the instance objects.
