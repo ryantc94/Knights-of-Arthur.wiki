@@ -4,6 +4,7 @@
 [Basics](#basics)
 
 ***
+# Basics
 ## JS Expression vs. Statement
 * JS Expressions: Expressions produce values. They are function arguments, the right side of an assignment, etc
 ```javascript
