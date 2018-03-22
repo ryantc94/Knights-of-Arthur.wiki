@@ -17,6 +17,15 @@
   ```javascript
   var foo;
   ```
+### JS Types
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
+1. Boolean
+2. null
+3. undefined
+4. Number
+5. String
+6. Symbol <- ??? new es6 type
+7. Object
 
 # Arrays
 ### map, reduce, filter (Array Methods)
@@ -250,8 +259,8 @@ Object.freeze(obj) //all properties are ready only and sealed
 ### Constructors - Factories for Instances
 * http://reactkungfu.com/2015/07/why-and-how-to-bind-methods-in-your-react-component-classes/
 * It's important to remember that constructors just return objects.
-> Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have **'this'** context pointing to new object and and will return **'this'** by default.
-* Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator.
+> Functions designed to be used with 'new' syntax are called _**constructors**_, a function called with new will have **'this'** context pointing to new object (unless the constructor explicitly returns a different object) and and will return **'this'** by default.
+* Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator. 
 > 
 1. Data is instance-specific and stored in the own properties of the instance objects.
 2. Behavior is shared by all instances—they have a common prototype object with methods.
