@@ -263,6 +263,7 @@ Object.freeze(obj) //all properties are ready only and sealed
 * It's important to remember that constructors just return objects.
 > Functions designed to be used with 'new' syntax are called **Constructors**, a function called with 'new' operator will have **'this'** context pointing to new object (unless the constructor explicitly returns a different object) and and will return **'this'** by default.
 * Constructors create objects that are called _**instances**_, and is invoked using the 'new' operator. 
+* All objects have a constructor property in their prototype.
 > 
 1. Data is instance-specific and stored in the own properties of the instance objects.
 2. Behavior is shared by all instances—they have a common prototype object with methods.
@@ -276,7 +277,7 @@ Object.freeze(obj) //all properties are ready only and sealed
 * Because of ambiguity Prototype Definition 2 can be also called instance prototype.
 
 #### instanceof Operator
-* By default constructor C will have prototype of C.prototype which will in turn have constructor of C.
+* By default constructor C will have prototype of C.prototype which will in turn have constructor of C (C.prototype.constructor).
 * instanceOf: determines whether value has been created by the constructor Constr or a subconstructor.
 ```javascript
 value instanceof Constr
@@ -288,8 +289,41 @@ value instanceof Constr
 ...
 
 ### Constructor Inheritance
-![Figure 17-5. Sub should inherit from Super: it should have all of Super’s prototype properties and all of Super’s instance properties in addition to its own. Note that methodB overrides Super’s methodB.](http://speakingjs.com/es5/images/spjs_2105.png)
+![](http://speakingjs.com/es5/images/spjs_2105.png)
+> Sub should inherit from Super: it should have all of Super’s prototype properties and all of Super’s instance properties in addition to its own. Note that methodB overrides Super’s methodB.
 
+#### Inheriting Instance Properties
+* Instance properties are set up in the constructor, so in order to get parents properties we must use call() to access parent's constructor.
+```javascript
+function Sub(prop1, prop2, prop3, prop4) {
+    //Remember Super is a function/constructor
+    Super.call(this, prop1, prop2);  // (1)
+    this.prop3 = prop3;  // (2)
+    this.prop4 = prop4;  // (3)
+}
+```
+#### Inheriting Prototype Properties
+* Shared properties such as methods are kept in the instance prototype.
+```javascript
+Sub.prototype = Object.create(Super.prototype);
+Sub.prototype.constructor = Sub;
+Sub.prototype.methodB = ...;
+Sub.prototype.methodC = ...;
+```
+![](http://speakingjs.com/es5/images/spjs_2106.png)
+
+#### Ensuring **instanceof** Works
+* “Ensuring that instanceof works” means that every instance of Sub must also be an instance of Super.
+![](http://speakingjs.com/es5/images/spjs_2107.png)
+
+#### Making a 'Super' call on methods for Overidding
+* **Home Object** is the object that owns a method.
+1. Super.prototype: Start your search in Super.prototype, the prototype of Sub.prototype (the home object of the current method Sub.prototype.methodB).
+2. methodB: Look for a method with the name methodB.
+3. call(this, ...): Call the method found in the previous step, and maintain the current this.
+
+### Methods of All Objects
+...
 
 Reference: [(SpeakingJS)](http://speakingjs.com/es5/ch17.html#prototype_relationship)
 
