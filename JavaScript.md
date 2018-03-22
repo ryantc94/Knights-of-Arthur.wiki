@@ -449,6 +449,7 @@ Reference: [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event
 
 https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
+https://www.pluralsight.com/guides/front-end-javascript/introduction-to-asynchronous-javascript
 
 ### Promises
 
