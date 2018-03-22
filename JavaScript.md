@@ -1,10 +1,8 @@
-# JavaScript
-
 ##### Table Of Contents
 [Basics](#basics)  
 [Functions](#functions)  
 [Objects and Inheritance](#objects and inheritance)
-***
+
 # Basics
 ## JS Expression vs. Statement
 * JS Expressions: Expressions produce values. They are function arguments, the right side of an assignment, etc
