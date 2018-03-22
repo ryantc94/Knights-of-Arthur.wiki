@@ -33,6 +33,7 @@ https://medium.com/@ericchurchill/the-react-source-code-a-beginners-walkthrough-
 * ... it's all React.createElement the parent the children ALLL OF IT!!! ITS EVERYWHEREEEEEEE!!!!!
 * https://gist.github.com/churchie317/6de326a075f9d573405190b770cd5490#file-react-element-183-265-js
 * children are placed inside special props.children
+* why can i this.props in class components but not functional components
 
 ### React Elements
 * Are UI objects and are immutable it represents the UI at single point in time 
