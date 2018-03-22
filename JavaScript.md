@@ -2,7 +2,7 @@
 [Basics](#basics)  
 [Arrays](#arrays)  
 [Functions](#functions)  
-[Scope, Environment, and Closure](#scope-environment-and-closure)  
+[Variables: Scope, Environment, and Closure](#variables-scope-environment-and-closure)  
 [Objects and Inheritance](#objects-and-inheritance)  
 [ES6 Classes JS](#es6-classes-js)  
 [Composition over Inheritance](#composition-over-inheritance)  
@@ -107,7 +107,7 @@ param => { statements }
 
 Reference: [(SpeakingJS)](http://speakingjs.com/es5/ch15.html)
 
-# Scope, Environment, and Closure
+# Variables: Scope, Environment, and Closure
 ...
 
 # Objects and Inheritance
