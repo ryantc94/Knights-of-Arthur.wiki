@@ -352,6 +352,8 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 
 ## JS Event Loop
 
+### JS Event Stuff 
+
 ## Async JavaScript
 
 ### Callback Functions + Async
