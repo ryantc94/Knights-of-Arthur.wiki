@@ -4,17 +4,17 @@
 [Objects and Inheritance](#objects and inheritance)
 
 # Basics
-## JS Expression vs. Statement
+### JS Expression vs. Statement
 * JS Expressions: Expressions produce values. They are function arguments, the right side of an assignment, etc
-```javascript
-3 * 7
-```
+  ```javascript
+  3 * 7
+  ```
 * JS Statements: Statements “do things.” A program is a sequence of statements. Here is an example of a statement, which declares (creates) a variable foo
-```javascript
-var foo;
-```
+  ```javascript
+  var foo;
+  ```
 
-# Functions
+# [Functions](http://speakingjs.com/es5/ch15.html)
 [JS Functions](http://speakingjs.com/es5/ch01.html#_functions)  
 [Arrow Functions](http://speakingjs.com/es5/ch01.html#_functions)  
 
@@ -22,39 +22,55 @@ var foo;
 
 ### Defining Function
 1. Function expression: when not given a name it is referred to as Anonymous Functions, versus when it is given a name and used for recursion.
-   ```javascript
-   var myFunction = function [name]([param1[, param2[, ..., paramN]]]) {
-     statements
-   };
-   ```
+  ```javascript
+  var myFunction = function [name]([param1[, param2[, ..., paramN]]]) {
+    statements
+  };
+  ```
 2. Function declaration: declarations are hoisted and require a name.
-   ```javascript
-   function name([param,[, param,[..., param]]]) {
-     [statements]
-   }
-   ```
+  ```javascript
+  function name([param,[, param,[..., param]]]) {
+    [statements]
+  }
+  ```
 3. Function constructor
-   ```javascript
-   new Function ([arg1[, arg2[, ...argN]],] functionBody)
-   ```
+  ```javascript
+  new Function ([arg1[, arg2[, ...argN]],] functionBody)
+  ```
 
 ### Calling a Function
 1. Normally
-```javascript
-s
-```
-2. new x() -> function becomes a constructor and creates a new object
-3. obj.x()
+  ```javascript
+  myfunction();
+  ```
+2. 'new' Operator: function becomes a constructor and creates a new object
+  ```javascript
+  new myfunction();
+  ```
+3. Method Call
+  ```javascript
+  obj.x();
+  ```
+4. Method Chaining
+  ```javascript
+  obj.function1().function2()
+  new obj.function1().function2()
+  ```
 
-* Function Arity
-* Extra args are ignored but can be retrieved through arguments object
-* Missing args are set to undefined by default
+### Function Arity
+* When extra args are supplied there are no side effects however they can be retrieved through the _arguments_ object
+  ```javascript
+  function(x) {
+    x = arguments[0]
+  }
+  ```
+* By default arguments are '_undefined_'
 
-* You can simulate Named Parameters by using an object literal {}
+### Named Parameters
+* Mimicked by using an object literal [(Stack Overflow)](https://stackoverflow.com/questions/11796093/named-parameters-in-javascript)
 
 ### ES6 Arrow Functions
 * 
-
 
 # Objects and Inheritance
 http://speakingjs.com/es5/ch17.html#prototype_relationship
