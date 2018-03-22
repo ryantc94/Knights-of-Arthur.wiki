@@ -25,12 +25,20 @@ var foo;
 ## Defining Function
 1. Function expression: when not given a name it is referred to as Anonymous Functions, versus when it is given a name and used for recursion.
    ```javascript
-         //[express part]
-   var x = function() {}
+   var myFunction = function [name]([param1[, param2[, ..., paramN]]]) {
+     statements
+   };
    ```
-2. Function declaration: i.e function x() {}
-   completely Hoisted
-3. Function constructor: i.e new Function('x', 'y', 'return x+y') ... evaluates the strings as a function
+2. Function declaration: declarations are hoisted and require a name.
+   ```javascript
+   function name([param,[, param,[..., param]]]) {
+     [statements]
+   }
+   ```
+3. Function constructor
+   ```javascript
+   new Function ([arg1[, arg2[, ...argN]],] functionBody)
+   ```
 
 * 3 ways to call a function
 1. Normally
