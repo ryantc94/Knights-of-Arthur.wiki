@@ -1,6 +1,6 @@
 ##### Table Of Contents
 [Basics](#basics)  
-[Functions](#functions)  
+[Functions](#functions )  
 [Objects and Inheritance](#objects and inheritance)
 
 # Basics
