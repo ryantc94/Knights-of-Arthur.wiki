@@ -17,16 +17,20 @@ var foo;
 ```
 
 # Functions
-[JS Functions](http://speakingjs.com/es5/ch01.html#_functions)
-[Arrow Functions](http://speakingjs.com/es5/ch01.html#_functions)
+[JS Functions](http://speakingjs.com/es5/ch01.html#_functions)  
+[Arrow Functions](http://speakingjs.com/es5/ch01.html#_functions)  
 
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 
-### Defining Function
-1. Function expression: i.e var x = function() {}
-* ^ when not given a name it is referred to as Anonymous Functions, vs when it is given a name and used for recursion.
+## Defining Function
+1. Function expression
+   ```javascript
+   var x = function() {}
+   ```
+   when not given a name it is referred to as Anonymous Functions, vs when it is given a name and used for 
+   recursion.
 2. Function declaration: i.e function x() {}
-* ^ completely Hoisted
+   completely Hoisted
 3. Function constructor: i.e new Function('x', 'y', 'return x+y') ... evaluates the strings as a function
 
 * 3 ways to call a function
