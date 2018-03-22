@@ -2,7 +2,7 @@
 [Basics](#basics)  
 [Arrays](#arrays)  
 [Functions](#functions)  
-[Objects and Inheritance](#objects-and-inheritance)
+[Objects and Inheritance](#objects-and-inheritance)  
 [Async JavaScript](#async-javascript)
 
 # Basics
