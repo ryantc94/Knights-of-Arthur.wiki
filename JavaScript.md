@@ -22,7 +22,7 @@ var foo;
 
 * All functions are objects, instances of Function and get their methods from Function.Prototype
 
-## Defining Function
+### Defining Function
 1. Function expression: when not given a name it is referred to as Anonymous Functions, versus when it is given a name and used for recursion.
    ```javascript
    var myFunction = function [name]([param1[, param2[, ..., paramN]]]) {
@@ -40,8 +40,11 @@ var foo;
    new Function ([arg1[, arg2[, ...argN]],] functionBody)
    ```
 
-* 3 ways to call a function
+### Calling a Function
 1. Normally
+```javascript
+s
+```
 2. new x() -> function becomes a constructor and creates a new object
 3. obj.x()
 
