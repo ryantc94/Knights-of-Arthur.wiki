@@ -87,6 +87,8 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
 ### Named Parameters
 * Mimicked by using an object literal [(Stack Overflow)](https://stackoverflow.com/questions/11796093/named-parameters-in-javascript)
 
+* es6 object shorthand instantiating... (functional components)
+
 ### ES6 Arrow Functions
 * why is using an arrow function make it so we don't need to bind methods in the constructor in order to use as event handlers (react question)?
 
@@ -268,19 +270,26 @@ Object.freeze(obj) //all properties are ready only and sealed
 * For example:
 ![](http://speakingjs.com/es5/images/spjs_2103.png)
 
-* **Terminology of Prototype**
+#### Terminology of Prototype
 1. Prototype Definition 1 (prototype relationship): An object can be the prototype of another object
 2. Prototype Definition 2 (prototype property): Each constructor C has a prototype property that refers to an object. That object becomes the prototype of all instances of C.
 * Because of ambiguity Prototype Definition 2 can be also called instance prototype.
 
+#### instanceof Operator
 * By default constructor C will have prototype of C.prototype which will in turn have constructor of C.
 * instanceOf: determines whether value has been created by the constructor Constr or a subconstructor.
 ```javascript
 value instanceof Constr
 ```
-* null's prototype if not Object.prototype
 
-* es6 object shorthand instantiating... (functional components)
+#### Data in 'prototype' Property
+...
+#### Private Data
+...
+
+### Constructor Inheritance
+![Figure 17-5. Sub should inherit from Super: it should have all of Super’s prototype properties and all of Super’s instance properties in addition to its own. Note that methodB overrides Super’s methodB.](http://speakingjs.com/es5/images/spjs_2105.png)
+
 
 Reference: [(SpeakingJS)](http://speakingjs.com/es5/ch17.html#prototype_relationship)
 
