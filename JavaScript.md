@@ -3,6 +3,8 @@
 [Arrays](#arrays)  
 [Functions](#functions)  
 [Objects and Inheritance](#objects-and-inheritance)  
+[Classes](#classes)  
+[Composition over Inheritance](#composition-over-inheritance)
 [Async JavaScript](#async-javascript)
 
 # Basics
@@ -346,7 +348,7 @@ class Point {
 
 * To Be Continued...  
 
-### Composition over Inheritance
+## Composition over Inheritance
 https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea
 https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e627dcd0aa
 
