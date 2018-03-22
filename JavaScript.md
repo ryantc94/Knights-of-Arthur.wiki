@@ -128,9 +128,9 @@ obj.['js'+'expression'] = 'jsExpression'
 * When code is executed on browser all functions and variables are defined on 'window' object, so when 'this' is used in a global function it refers to window.
 * When we use strict mode, 'this' holds the value of undefined in global functions and in anonymous functions that are not bound to any object.
 3. Function Methods
-1. **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
-2. **Call**: calls a function with a given 'this' property and arguments.
-3. **Apply**: calls a function with a given 'this' property and argument as an array.
+> **Bind**: creates a new function but has its 'this' property set to a particular object (so it sets this before it is called)
+  **Call**: calls a function with a given 'this' property and arguments.
+  **Apply**: calls a function with a given 'this' property and argument as an array.
 4. 'new' Operator: Please review below for more information...
 
 Reference: [(StackOverflow)](https://stackoverflow.com/questions/28016664/when-you-pass-this-as-an-argument/28016676#28016676)
