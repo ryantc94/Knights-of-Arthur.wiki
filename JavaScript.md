@@ -2,7 +2,8 @@
 
 ##### Table Of Contents
 [Basics](#basics)
-
+[Functions](#functions)
+[Objects and Inheritance](#objects and inheritance)
 ***
 # Basics
 ## JS Expression vs. Statement
@@ -15,7 +16,7 @@
 var foo;
 ```
 
-## Functions
+# Functions
 [JS Functions](http://speakingjs.com/es5/ch01.html#_functions)
 [Arrow Functions](http://speakingjs.com/es5/ch01.html#_functions)
 
@@ -43,7 +44,7 @@ var foo;
 * 
 
 
-## Objects and Inheritance
+# Objects and Inheritance
 http://speakingjs.com/es5/ch17.html#prototype_relationship
 
 * A key/value entry in an object is referred to as a _**property**_, where the key can only be a string but the value can be anything.
