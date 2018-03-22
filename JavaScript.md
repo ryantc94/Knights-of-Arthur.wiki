@@ -1,5 +1,6 @@
 ##### Table Of Contents
 [Basics](#basics)  
+[Arrays](#arrays)  
 [Functions](#functions)  
 [Objects and Inheritance](#objects-and-inheritance)
 
@@ -13,6 +14,13 @@
   ```javascript
   var foo;
   ```
+
+# Arrays
+### map, reduce, filter (Array Methods)
+1. **Map**: returns a new array with the results of applying a callback to each element in original array 
+2. **Reduce**: applies a callback on an accumulator and each element in array and returns single value, the accumulator should be in callback parameters i.e (accumulator, nextElement)
+* ^If no initial value is supplied, the first element in the array will be used^
+3. **Filter**: returns a new array with the elements in the original array that pass the callback
 
 # Functions
 
@@ -340,12 +348,6 @@ class Point {
 ### Composition over Inheritance
 https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea
 https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e627dcd0aa
-
-### map, reduce, filter (Array Methods)
-1. **Map**: returns a new array with the results of applying a callback to each element in original array 
-2. **Reduce**: applies a callback on an accumulator and each element in array and returns single value, the accumulator should be in callback parameters i.e (accumulator, nextElement)
-* ^If no initial value is supplied, the first element in the array will be used^
-3. **Filter**: returns a new array with the elements in the original array that pass the callback
 
 ## JS Event Loop
 
