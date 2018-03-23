@@ -28,7 +28,13 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
 6. Symbol <- ??? new es6 type
 7. Object
 
-###
+### JS Statements
+#### do... while
+```javascript
+do {
+ statement
+} while(expression);
+``` 
 
 # Arrays
 ### map, reduce, filter (Array Methods)
