@@ -36,6 +36,9 @@ do {
 } while(expression);
 ``` 
 
+### Built-In Functions
+1. Math.random(): returns a **floating-point**, pseudo-random number between 0 (inclusive) and 1 (exclusive).
+
 # Arrays
 ### map, reduce, filter (Array Methods)
 1. **Map**: returns a new array with the results of applying a callback to each element in original array 
