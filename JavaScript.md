@@ -453,7 +453,7 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 * The Event Loop constantly checks if the Call Stack is empty, and when it is empty it'll pull from the Event Queue and moves them to the Call Stack.
 * Each message is processed before the next one can run, whenever a function runs, it cannot be pre-empted and will run entirely before any other code runs (and can modify data the function manipulates). 
 * In web browsers, messages are added anytime an event occurs and there is an event listener attached to it.
-
+https://stackoverflow.com/questions/46631446/javascript-when-do-callback-functions-enter-event-queue
 https://medium.com/@gaurav.pandvia/understanding-javascript-function-executions-tasks-event-loop-call-stack-more-part-1-5683dea1f5ec
 Reference: [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
 [(Other)](https://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/)
