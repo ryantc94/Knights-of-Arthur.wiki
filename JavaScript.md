@@ -37,7 +37,7 @@ do {
 ``` 
 
 ### Built-In Functions
-1. **Math.random()**: returns a **floating-point**, pseudo-random number between 0 (inclusive) and 1 (exclusive).
+**Math.random()**: returns a **floating-point**, pseudo-random number between 0 (inclusive) and 1 (exclusive).
 
 # Arrays
 ### map, reduce, filter (Array Methods)
