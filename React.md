@@ -23,6 +23,8 @@ https://engineering.hexacta.com/didact-learning-how-react-works-by-building-it-f
 * https://hackernoon.com/virtual-dom-in-reactjs-43a3fdb1d130
 * Basically React keeps a DOM object called the Virtual DOM and a version of the previous snapshot of the Virtual DOM. Once a change is made React will batch the changes, and revise the DOM only at the point it was changed with the batch of modifications.
 
+### React Reconciliation
+
 ***
 
 ## React Coding
