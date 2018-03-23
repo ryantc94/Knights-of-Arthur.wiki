@@ -9,6 +9,7 @@
 [Async JavaScript](#async-javascript)
 
 # Basics
+http://speakingjs.com/es5/ch01.html#_functions
 ### JS Expression vs. Statement
 * JS Expressions: Expressions produce values. They are function arguments, the right side of an assignment, etc
   ```javascript
