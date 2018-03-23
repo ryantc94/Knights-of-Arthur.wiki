@@ -40,9 +40,6 @@ do {
 ### Built-In Functions
 **Math.random()**: returns a **floating-point**, pseudo-random number between 0 (inclusive) and 1 (exclusive).
 
-### Pass-By-Value
-https://stackoverflow.com/questions/518000/is-javascript-a-pass-by-reference-or-pass-by-value-language
-
 # Arrays
 ### map, reduce, filter (Array Methods)
 1. **Map**: returns a new array with the results of applying a callback to each element in original array 
@@ -100,7 +97,13 @@ https://stackoverflow.com/questions/518000/is-javascript-a-pass-by-reference-or-
   ```
 * By default arguments are '_undefined_'
 
+### Pass-By-Value
+https://stackoverflow.com/questions/518000/is-javascript-a-pass-by-reference-or-pass-by-value-language
+
 ### Named Parameters
+* When calling a function in a programming language, there are two ways to map arguments and parameters.
+1. **Positional parameters** are mapped by position. The first actual parameter is mapped to the first formal parameter, the second actual to the second formal, and so on.
+2. **Named parameters** use names (labels) to perform the mapping. Names are associated with formal parameters in a function definition and label actual parameters in a function call. It does not matter in which order named parameters appear, as long as they are correctly labeled.
 * Mimicked by using an object literal [(Stack Overflow)](https://stackoverflow.com/questions/11796093/named-parameters-in-javascript)
 
 * es6 object shorthand instantiating... (functional components)
