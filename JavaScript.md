@@ -454,6 +454,7 @@ https://medium.com/javascript-scene/why-composition-is-harder-with-classes-c3e62
 * Each message is processed before the next one can run, whenever a function runs, it cannot be pre-empted and will run entirely before any other code runs (and can modify data the function manipulates). 
 * In web browsers, messages are added anytime an event occurs and there is an event listener attached to it.
 
+https://medium.com/@gaurav.pandvia/understanding-javascript-function-executions-tasks-event-loop-call-stack-more-part-1-5683dea1f5ec
 Reference: [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
 [(Other)](https://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/)
 
@@ -464,7 +465,7 @@ Reference: [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event
 * Callbacks are asynchronous, look at setTimeout inside functions as an example, callbacks will wait to be fired until a response is received.
 * ^ Node, for example, is built entirely on an asynchronous concept and uses callbacks extensively.
 * Certain functions add to the event queue
-
+https://medium.com/@gaurav.pandvia/understanding-javascript-function-executions-tasks-event-loop-call-stack-more-part-1-5683dea1f5ec
 https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
 https://www.pluralsight.com/guides/front-end-javascript/introduction-to-asynchronous-javascript
