@@ -1,4 +1,7 @@
 https://engineering.hexacta.com/didact-learning-how-react-works-by-building-it-from-scratch-51007984e5c5
+https://github.com/reactjs/reselect
+https://medium.freecodecamp.org/understanding-memoize-in-javascript-51d07d19430e
+
 ## React Development
 
 * Remember React is a JavaScript library, on the low-level I think its just creating the DOM by adding to the document.() ...
