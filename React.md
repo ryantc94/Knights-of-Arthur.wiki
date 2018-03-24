@@ -176,7 +176,7 @@ https://stackoverflow.com/questions/23700540/cross-cutting-concern-example
 * https://goshakkk.name/instant-form-fields-validation-react/
 * https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
 
-### Managing State and Lifecycle
+### Managing State
 * this.props is added by React and this.state is special
 * this.setState({}) causes React to re-render the component
 * Don't change state directly because this.setState may overwrite your changes.
@@ -186,7 +186,26 @@ https://stackoverflow.com/questions/23700540/cross-cutting-concern-example
 * It seems like only UI changes should be considered state changes and it is bad practice to store data as state.
 * Usually state is managed by the most common ancestor or a managing component that is higher up. State is then passed down as props and updates are based back up through function props.
 
-* To lift state up to the most common ancestor: 
+### Lifecycle Hooks
+
+#### Mounting
+constructor()
+componentWillMount()
+render()
+componentDidMount()
+
+#### Updating
+componentWillReceiveProps()
+shouldComponentUpdate()
+componentWillUpdate()
+render()
+componentDidUpdate()
+
+#### Unmounting
+componentWillUnmount()
+
+#### Error Handling
+componentDidCatch()
 
 ***
 
