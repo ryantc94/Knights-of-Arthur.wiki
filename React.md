@@ -179,6 +179,7 @@ https://stackoverflow.com/questions/23700540/cross-cutting-concern-example
 ### Managing State and Lifecycle
 * this.props is added by React and this.state is special
 * this.setState({}) causes React to re-render the component
+* Don't change state directly because this.setState may overwrite your changes.
 * React may batch multiple setState() calls into a single update for performance, so you can't depend on state or props being the value you want after setState()
 * ^ fix for this: can use the callback option of setState that takes (prevState, props)
 
