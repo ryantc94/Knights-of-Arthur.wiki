@@ -46,8 +46,10 @@ Mongoose
   - schema: same as a collection
   - model: actual constructors used to create objects
   - object: same as document
- 
-  ORM/ODM
+  - Mongoose only throws error when there is actually an err, not finding something is not an error
+https://stackoverflow.com/questions/38329730/mongoose-always-return-null-instead-of-an-error-when-no-result-found  
+
+  ORM/ODM (how do these work???)
  
   - map objects in your app to their counterparts in your database
  
