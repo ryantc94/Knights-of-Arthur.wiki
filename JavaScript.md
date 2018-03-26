@@ -100,7 +100,7 @@ do {
 ### Pass-By-Value
 https://stackoverflow.com/questions/518000/is-javascript-a-pass-by-reference-or-pass-by-value-language
 
-### Named Parameters
+### Named Parameters ???
 * When calling a function in a programming language, there are two ways to map arguments and parameters.
 1. **Positional parameters** are mapped by position. The first actual parameter is mapped to the first formal parameter, the second actual to the second formal, and so on.
 2. **Named parameters** use names (labels) to perform the mapping. Names are associated with formal parameters in a function definition and label actual parameters in a function call. It does not matter in which order named parameters appear, as long as they are correctly labeled.
