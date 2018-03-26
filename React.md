@@ -210,20 +210,6 @@ componentDidCatch()
 
 ***
 
-## Webpack 
-
-1. **Entry**
-* Specify entry with 'entry:' property
-* From entry it outputs dependencies into 'bundles'
-2. **Output**
-* Specify output with 'output:' property
-* Tells webpack where to output 'bundles' and what to name them
-3. **Loader**
-* 
-4. **Plugin**
-
-***
-
 ## Create-React-App
 
 * react-script is the engine that starts react.
