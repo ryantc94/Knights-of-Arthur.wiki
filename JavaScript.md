@@ -468,6 +468,7 @@ Reference: [(MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event
 https://medium.com/@gaurav.pandvia/understanding-javascript-function-executions-tasks-event-loop-call-stack-more-part-1-5683dea1f5ec
 https://brandonwamboldt.ca/asynchronous-javascript-with-callbacks-1769/
 https://medium.com/codebuddies/getting-to-know-asynchronous-javascript-callbacks-promises-and-async-await-17e0673281ee
+https://blog.sessionstack.com/how-does-javascript-actually-work-part-1-b0bacc073cf
 https://www.pluralsight.com/guides/front-end-javascript/introduction-to-asynchronous-javascript
 https://www.youtube.com/watch?v=8aGhZQkoFbQ
 
