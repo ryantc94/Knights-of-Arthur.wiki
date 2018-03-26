@@ -107,6 +107,7 @@ https://stackoverflow.com/questions/518000/is-javascript-a-pass-by-reference-or-
 * Mimicked by using an object literal [(Stack Overflow)](https://stackoverflow.com/questions/11796093/named-parameters-in-javascript)
 
 * es6 object shorthand instantiating... (functional components)
+* es6 default param
 
 ### ES6 Arrow Functions
 * ES6 arrow function is short hand for writing a function expression. 
