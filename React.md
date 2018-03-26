@@ -13,6 +13,7 @@ https://medium.freecodecamp.org/understanding-memoize-in-javascript-51d07d19430e
 * ^ With Server side rendering, the initial content is generated on the server, so your browser can download a page with HTML content already in place. Updates to the content are still handled in the browser.
 
 ### Serving React Server Side (Link 3)
+https://medium.com/styled-components/the-simple-guide-to-server-side-rendering-react-with-styled-components-d31c6b2b8fbf
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
 * http://wesbos.com/template-strings-html/
 * ... I did not know you could just write HTML into a constant and then just give that to the DOM in the html property with javascript.
