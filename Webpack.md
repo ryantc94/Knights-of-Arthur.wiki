@@ -1,3 +1,16 @@
 https://www.jonathan-petitcolas.com/2016/01/23/webpack-html-plugin-in-a-nutshell.html
 https://underthehood.myob.com/changing-of-the-guard-in-web-technologies/
 https://medium.com/@rajaraodv/webpack-the-confusing-parts-58712f8fcad9
+
+## Webpack 
+
+### Concepts
+1. **Entry**
+* Specify entry with 'entry:' property
+* From entry it outputs dependencies into 'bundles'
+2. **Output**
+* Specify output with 'output:' property
+* Tells webpack where to output 'bundles' and what to name them
+3. **Loader**
+* 
+4. **Plugin**
