@@ -32,7 +32,12 @@ function actionCreator(text) {
 * Action creator dispatch (why cant dispatch be in the action creator and has to be given to dispatch)???
 
 ## Reducers
+### Designing State Shape
+### Handling Actions
 **Reducers**: specifies how the state changes in response to dispatched action.
+* Reducers are called reducers because they are the type of function you would pass to Array.prototype.reducer
+* Reducers must remain pure: never mutate args, never perform side affects like API calls/routing, never call non-pure functions
+* 
 
 ## Store
 
