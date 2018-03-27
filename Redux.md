@@ -10,6 +10,26 @@ https://developer.apple.com/library/content/documentation/General/Conceptual/Dev
 * Reducers have to be pure functions
 
 ## Actions
+**Actions**: data payloads that send information from application to the store, and are the only information stores can receive.
+* store.dispatch(), dispatches an action to update the store
+* Actions are plain javaScript objects, and they must have a property 'type'
+```javascript
+{
+  //'type' is required
+  type: 'example_action',
+  text: 'This action is an example'
+}
+```
+### Action Creators
+* **Action Creators** are functions that create actions.
+```javascript
+function actionCreator(text) {
+  return {
+    type: 'example_action',
+    text
+}
+```
+* Action creator dispatch (why cant dispatch be in the action creator and has to be given to dispatch)???
 
 ## Reducers
 
@@ -18,5 +38,6 @@ https://developer.apple.com/library/content/documentation/General/Conceptual/Dev
 ## Data Flow
 
 ## Redux + React
+https://github.com/reactjs/react-redux
 
 ## Async Actions
