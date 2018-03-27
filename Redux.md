@@ -32,6 +32,7 @@ function actionCreator(text) {
 * Action creator dispatch (why cant dispatch be in the action creator and has to be given to dispatch)???
 
 ## Reducers
+**Reducers**: specifies how the state changes in response to dispatched action.
 
 ## Store
 
