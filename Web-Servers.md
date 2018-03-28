@@ -1,3 +1,5 @@
+HTTP, NodeJS, Express, Django
+
 uhhhh... when reading this each ^ refers to the level of parent bullet its referring to... just a reference
 
 ***
@@ -10,7 +12,6 @@ uhhhh... when reading this each ^ refers to the level of parent bullet its refer
 
 
 
-HTTP, NodeJS, Express, Django
 * HTTP Module is built off of Net Module
 * ^ http.createServer creates and returns a http.Server object
 * ^^ http.Server object has methods for listening to connections and so forth
