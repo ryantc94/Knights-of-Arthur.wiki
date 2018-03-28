@@ -33,10 +33,13 @@ function actionCreator(text) {
 
 ## Reducers
 ### Designing State Shape
+https://github.com/paularmstrong/normalizr
 ### Handling Actions
 **Reducers**: specifies how the state changes in response to dispatched action.
 * Reducers are called reducers because they are the type of function you would pass to Array.prototype.reducer
 * Reducers must remain pure: never mutate args, never perform side affects like API calls/routing, never call non-pure functions
+* Redux will call reducer with an undefined state for the first time, so the reducer should catch this
+* Reducers must assign the state change to a new object or return the original state, it must not mutate the passed in state object
 * 
 
 ## Store
