@@ -18,6 +18,10 @@ The engine uses a just-in-time compiler to compile JS to **Machine Code** during
 * After code has run for some time the **Profiler thread** will determine which methods should be optimized. Then **Crankshaft** will starting optimizing on a separate thread, translating the **JS Abstract Syntax Tree** to a high-level **Static Single-Assignment (SSA)** called **Hydrogen** and tries to optimize the SSA graph.
 * The first optimization is **Inlining** as much code as possible.
 
+##### Hidden Classes
+* JS is a prototype based **Dynamic Language** (a language where object properties can be added/removed during after instantiated)
+* Most JS interpreters use hash function based dictionary like structures to store the location of object property values in memory.
+
 ### Runtime
 * Many APIs in the browser (i.e setTimeOut) are not provided by the JS Engine, they are actually part of the Web API
 ![](https://cdn-images-1.medium.com/max/1600/1*4lHHyfEhVB0LnQ3HlhSs8g.png)
@@ -45,6 +49,7 @@ printSquare(5);
 ## Glossary
 
 Compiler
+Dynamic Language
 Intepreter
 Profiler Theader  
 Machine Code
@@ -53,3 +58,6 @@ Stating Single Assignment
 Hydrogen
 Inlining: the process of replacing a call site (line of code where function is called) with the body of a called function. (How does inlining help optimize code???)
 ![](https://cdn-images-1.medium.com/max/1600/0*RRgTDdRfLGEhuR7U.png)
+
+## Notes
+Refresh on memory stuff (CSO ... basically refresh CSO)
