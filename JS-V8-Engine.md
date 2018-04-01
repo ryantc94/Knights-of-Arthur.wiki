@@ -16,11 +16,7 @@ The engine uses a just-in-time compiler to compile JS to **Machine Code** during
 * V8 Engine uses multiple threads under the hood, main thread reads -> compiles -> executes code, separate threads compile and optimize code, a **Profiler thread** (???) will during runtime determines which code is time consuming so Crankshaft can optimize it, and other threads to garbage collect.
 * When executing JS code, V8 Engine will first compile code with **Full-CodeGen** which compiles the JS to Machine Code in order to quickly begin execution and bypassing the need for an interpreter.
 * After code has run for some time the **Profiler thread** will determine which methods should be optimized. Then **Crankshaft** will starting optimizing on a separate thread, translating the **JS Abstract Syntax Tree** to a high-level **Static Single-Assignment (SSA)** called **Hydrogen** and tries to optimize the SSA graph.
-
-##### Inlining
-* Inlining: the process of replacing a call site (line of code where function is called) with the body of a called function.
-![](https://cdn-images-1.medium.com/max/1600/0*RRgTDdRfLGEhuR7U.png)
-
+* The first optimization is **Inlining** as much code as possible.
 
 ### Runtime
 * Many APIs in the browser (i.e setTimeOut) are not provided by the JS Engine, they are actually part of the Web API
@@ -55,3 +51,5 @@ Machine Code
 JS Abstract Syntax Tree
 Stating Single Assignment
 Hydrogen
+Inlining: the process of replacing a call site (line of code where function is called) with the body of a called function. (How does inlining help optimize code???)
+![](https://cdn-images-1.medium.com/max/1600/0*RRgTDdRfLGEhuR7U.png)
