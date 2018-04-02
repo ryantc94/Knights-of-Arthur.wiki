@@ -21,6 +21,21 @@ The engine uses a just-in-time compiler to compile JS to **Machine Code** during
 ##### Hidden Classes
 * JS is a prototype based **Dynamic Language** (a language where object properties can be added/removed during after instantiated)
 * Most JS interpreters use hash function based dictionary like structures to store the location of object property values in memory.
+* This isn't as efficient as **Non-Dynamic Languages** like Java... in Java all object properties are determined by a **fixed object layout** before compilation therefore each property can be stored as continuous buffer in memory with a fixed offset which can easily be determined by type.(i dont understand what that means look in OOP/CSO)
+* V8 uses **Hidden Classes** to store location of object properties in memory instead.
+* A **Hidden Class** works similar to a fixed object layout except its created during runtime.
+```javascript
+function Point(x, y) {
+    this.x = x;
+    this.y = y;
+}
+var p1 = new Point(1, 2);
+```
+![](https://cdn-images-1.medium.com/max/1600/1*pVnIrMZiB9iAz5sW28AixA.png)
+1. On "new Point(1,2)" invocation an empty Hidden Class C0 is created
+2. When "this.x = x" is executed a second Hidden Class C1 is created based on C0 that describes where to locate "x" can be found and is stored as offset 0.
+``` Which means that when viewing a point object in the memory as a continuous buffer, the first offset will correspond to property “x” ```
+3. 
 
 ### Runtime
 * Many APIs in the browser (i.e setTimeOut) are not provided by the JS Engine, they are actually part of the Web API
@@ -56,8 +71,10 @@ Machine Code
 JS Abstract Syntax Tree
 Stating Single Assignment
 Hydrogen
+Fixed Object Layout
 Inlining: the process of replacing a call site (line of code where function is called) with the body of a called function. (How does inlining help optimize code???)
 ![](https://cdn-images-1.medium.com/max/1600/0*RRgTDdRfLGEhuR7U.png)
 
 ## Notes
-Refresh on memory stuff (CSO ... basically refresh CSO)
+Refresh on memory stuff (CSO ... basically refresh CSO and OOP yes OOP mostly OOP cause that was Java... multi-threaded programming was mostly CSO)
+https://github.com/nyu-oop-sp17?page=2
