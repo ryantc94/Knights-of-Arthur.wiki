@@ -19,6 +19,22 @@ http://speakingjs.com/es5/ch01.html#_functions
   ```javascript
   var foo;
   ```
+* Expression Statements are not allowed to begin with { or 'function' key word.
+
+### Eval
+?????
+
+### IIFE
+```javascript
+( function (){ return 'foo' } () ) <-- IIFE ... how does the first pair of () work...
+function (){ return 'foo' }() <-- returns an error because JS sees a function declarations which must have a name
+function bar(){ return 'foo' } () <-- returns an error because function declarations can't be immediately invoked, whatever follows a function declaration must be a legal statement
+```
+
+### Semicolons
+* Normally statements are terminated except for those with paranthesis
+* 
+
 ### JS Types
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
 1. Boolean
@@ -58,7 +74,7 @@ do {
     statements
   };
   ```
-2. Function declaration: declarations are hoisted and require a name.
+2. Function declaration: declarations are hoisted and **require a name**.
   ```javascript
   function name([param,[, param,[..., param]]]) {
     [statements]
