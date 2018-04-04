@@ -15,7 +15,7 @@ http://speakingjs.com/es5/ch01.html#_functions
   ```javascript
   3 * 7
   ```
-* JS Statements: Statements “do things.” A program is a sequence of statements. Here is an example of a statement, which declares (creates) a variable foo
+* JS Statements: Statements “do things.” A program is a sequence of statements. _An expression can be used wherever a statement can be use, this is called an expression statement_. Here is an example of a statement, which declares (creates) a variable foo
   ```javascript
   var foo;
   ```
