@@ -56,6 +56,9 @@ do {
 ### Built-In Functions
 **Math.random()**: returns a **floating-point**, pseudo-random number between 0 (inclusive) and 1 (exclusive).
 
+### String Templates Literals
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+
 # Arrays
 ### map, reduce, filter (Array Methods)
 1. **Map**: returns a new array with the results of applying a callback to each element in original array 
