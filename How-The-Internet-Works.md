@@ -8,7 +8,18 @@ Response/Request
 ??? How does it ask for JS + CSS and express serves back html?
  
 ## Intro
- 
+* Every computer connected to the Internet has a unique address. This address is called an **IP (Internet Protocol) Address** which follows the pattern _nnn.nnn.nnn.nnn_ where n can be any number from 0 - 255.
+* If you are connecting to the internet with an **ISP** you are usually assigned a temporary IP address. Connecting through **LAN** provides a permanent IP address or a temporary address from a **DHCP server**.
+
+## Protocols and Stacks
+* When sending a message from computer to computer the message has to be converted from text to electronic signals transmitted over Internet and then translated back. This is done through the **Protocol Stack**, which is usually built in to the computer's OS.
+* Connections to the Internet are built on the **TCP/IP Protocol Stack** which looks like this:
+1. Application Layer - protocol specific to applications
+2. Transmission Control Protocol Layer - directs packets to specific application on an application using a port number
+3. Internet Protocol Layer - directs packets to specific computer with correct IP address
+4. Hardware Layer - converts binary packet data to electronic signals and back
+![](http://www.theshulers.com/whitepapers/internet_whitepaper/images/ruswp_diag2.gif)
+
 ## URL
 * Universal Resource Locater
 ```
