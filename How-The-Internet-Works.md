@@ -14,12 +14,24 @@ Response/Request
 ## Protocols and Stacks
 * When sending a message from computer to computer the message has to be converted from text to electronic signals transmitted over Internet and then translated back. This is done through the **Protocol Stack**, which is usually built in to the computer's OS.
 * Connections to the Internet are built on the **TCP/IP Protocol Stack** which looks like this:
->
-1. Application Layer - protocol specific to applications
-2. Transmission Control Protocol Layer - directs packets to specific application on an application using a port number
-3. Internet Protocol Layer - directs packets to specific computer with correct IP address
-4. Hardware Layer - converts binary packet data to electronic signals and back
+```
+Application Layer - protocol specific to applications
+Transmission Control Protocol Layer - directs packets to specific application on an application using a port number
+Internet Protocol Layer - directs packets to specific computer with correct IP address
+Hardware Layer - converts binary packet data to electronic signals and back
+```
 ![](http://www.theshulers.com/whitepapers/internet_whitepaper/images/ruswp_diag2.gif)
+* Message is broken down into chunks by each layer, these chunks of data are called **Packets**. Data sent over the Internet is sent in manageable packets.
+1. Packets start at Application layer and move to TCP layer and is assigned a port number.
+2. Packets are then sent to IP layer where it receives its destination IP address.
+3. Hardware layer will then turn packet into electronic signals and send it over phone line (??? and how does wifi work???).
+4. ISP router has direct connection to phone line, looks at the packets IP address and figures out where to send packet.
+5. When packet arrives at destination the process is reversed until it is in its original form.
+
+## Networking Infrastructure
+![](http://www.theshulers.com/whitepapers/internet_whitepaper/images/ruswp_diag3.gif)
+* The ISP maintains a pool of modems for dial in customers that is managed by some form of computer which controls data flow to backbone/line router, this is called a **Port Server** setup.
+* 
 
 ## URL
 * Universal Resource Locater
