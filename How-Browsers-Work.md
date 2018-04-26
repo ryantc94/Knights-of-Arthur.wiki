@@ -18,8 +18,8 @@
 * Different browsers use different rendering engines, Chrome uses the **Blink** rendering engine, which is a fork of Webkit which Safari uses.
 
 ### Main Flow
-![](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/flow.png)
-![](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/webkitflow.png)
+![https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/flow.png]()
+![https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/webkitflow.png]()
 1. Rendering Engine will get the requested documents from the Networking Layer, usually done in 8Kb chunks
 2. Rendering Engine parses HTML and converts the elements into a **DOM nodes** that will be part of the **'Content Tree'**
 3. Rendering Engine will parse style data from both inline and external CSS. 
